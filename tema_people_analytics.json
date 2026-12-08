@@ -1,0 +1,28 @@
+{
+  "name": "People Analytics | Eliziane Mota",
+  "dataColors": ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"],
+  "background": "#FFFFFF",
+  "foreground": "#191919",
+  "tableAccent": "#257de0",
+  "good": "#008a17",
+  "neutral": "#c4c4c4",
+  "bad": "#ec4647",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#191919" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#191919" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 9, "color": "#666666" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#191919" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E3E3E3" } }, "radius": 6 }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#ECECEC" } } }]
+      }
+    },
+    "page": {
+      "*": { "background": [{ "color": { "solid": { "color": "#F6F7F9" } }, "transparency": 0 }] }
+    }
+  }
+}

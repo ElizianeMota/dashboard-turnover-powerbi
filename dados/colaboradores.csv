@@ -1,0 +1,912 @@
+id_colaborador,genero,area,cargo,nivel,localidade,data_admissao,data_desligamento,tipo_saida,salario,grupo_saida,meses_de_casa_na_saida,faixa_tempo_casa_saida
+C0001,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-08-16,,,2097.49,,,
+C0002,M,Lojas,Operador de Loja,Operacional,Recife,2020-06-29,,,1890.06,,,
+C0003,M,Comercial,Analista Comercial,Analista,Recife,2022-12-29,,,5024.1,,,
+C0004,F,Lojas,Operador de Loja,Operacional,Recife,2019-07-17,2025-06-04,Pedido de demissão,2020.95,Voluntária,71,Mais de 2 anos
+C0005,F,Lojas,Operador de Loja,Operacional,Recife,2020-03-26,2024-10-18,Pedido de demissão,1699.8,Voluntária,55,Mais de 2 anos
+C0006,M,Lojas,Operador de Loja,Operacional,Recife,2022-05-13,,,1865.73,,,
+C0007,M,Logística,Analista de Logística,Analista,Recife,2022-07-25,,,4330.54,,,
+C0008,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-01-27,,,1843.55,,,
+C0009,M,Comercial,Assistente Comercial,Operacional,Recife,2021-03-18,2024-04-09,Dispensa sem justa causa,2790.34,Involuntária,37,Mais de 2 anos
+C0010,M,Lojas,Operador de Loja,Operacional,Recife,2023-05-30,2025-08-14,Pedido de demissão,1827.95,Voluntária,27,Mais de 2 anos
+C0011,M,Comercial,Analista Comercial,Analista,Recife,2019-05-03,,,5185.86,,,
+C0012,M,Lojas,Operador de Loja,Operacional,Caruaru,2017-08-18,,,1821.15,,,
+C0013,M,Lojas,Operador de Loja,Operacional,Petrolina,2019-02-08,2025-08-24,Dispensa sem justa causa,1975.3,Involuntária,78,Mais de 2 anos
+C0014,F,Lojas,Líder de Loja,Liderança,Caruaru,2018-11-09,2024-06-01,Pedido de demissão,3926.6,Voluntária,67,Mais de 2 anos
+C0015,M,Tecnologia,Analista de Sistemas,Analista,Recife,2020-03-08,,,7113.05,,,
+C0016,F,Lojas,Operador de Loja,Operacional,Recife,2020-01-07,2024-05-04,Dispensa sem justa causa,1768.43,Involuntária,52,Mais de 2 anos
+C0017,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2018-01-04,,,2075.85,,,
+C0018,M,Comercial,Assistente Comercial,Operacional,Petrolina,2017-02-28,,,3556.84,,,
+C0019,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-12-28,,,1851.56,,,
+C0020,F,Logística,Auxiliar de Logística,Operacional,Recife,2017-12-24,,,1836.82,,,
+C0021,F,RH,Coordenador de RH,Gestão,Recife,2023-05-25,,,10612.69,,,
+C0022,M,Tecnologia,Analista de Sistemas,Analista,Caruaru,2023-08-27,2024-05-19,Dispensa sem justa causa,6625.14,Involuntária,9,6 a 12 meses
+C0023,F,Comercial,Analista Comercial,Analista,Recife,2023-12-06,2025-12-17,Acordo,5234.68,Involuntária,24,Mais de 2 anos
+C0024,M,Lojas,Operador de Loja,Operacional,Recife,2019-08-11,2025-08-07,Pedido de demissão,1765.6,Voluntária,72,Mais de 2 anos
+C0025,F,Tecnologia,Analista de Sistemas,Analista,Recife,2018-04-03,2025-04-06,Pedido de demissão,7573.76,Voluntária,84,Mais de 2 anos
+C0026,M,Logística,Coordenador de Logística,Gestão,Caruaru,2023-01-14,2025-09-05,Pedido de demissão,8490.34,Voluntária,32,Mais de 2 anos
+C0027,F,Lojas,Operador de Loja,Operacional,Recife,2019-03-12,,,1824.81,,,
+C0028,M,Lojas,Operador de Loja,Operacional,Recife,2022-03-25,2025-08-16,Acordo,2127.48,Involuntária,41,Mais de 2 anos
+C0029,M,RH,Assistente de RH,Operacional,Caruaru,2021-08-20,,,2653.73,,,
+C0030,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2019-01-10,2024-08-10,Dispensa sem justa causa,7874.95,Involuntária,67,Mais de 2 anos
+C0031,F,Lojas,Operador de Loja,Operacional,Recife,2022-11-15,2024-02-04,Dispensa sem justa causa,1688.61,Involuntária,15,1 a 2 anos
+C0032,F,Comercial,Assistente Comercial,Operacional,Recife,2023-05-23,,,2453.67,,,
+C0033,F,Logística,Analista de Logística,Analista,Recife,2019-12-31,,,4474.46,,,
+C0034,F,Lojas,Operador de Loja,Operacional,Recife,2021-10-02,2025-04-16,Dispensa sem justa causa,2147.97,Involuntária,42,Mais de 2 anos
+C0035,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2018-08-27,,,2002.57,,,
+C0036,M,Lojas,Operador de Loja,Operacional,Recife,2022-10-27,2024-02-14,Pedido de demissão,1819.95,Voluntária,16,1 a 2 anos
+C0037,M,Financeiro,Analista Financeiro,Analista,Recife,2022-06-11,2024-01-14,Pedido de demissão,6218.32,Voluntária,19,1 a 2 anos
+C0038,F,Lojas,Líder de Loja,Liderança,Recife,2019-09-09,2024-11-14,Acordo,3751.4,Involuntária,62,Mais de 2 anos
+C0039,F,Lojas,Operador de Loja,Operacional,Recife,2019-07-24,2025-12-27,Dispensa sem justa causa,2022.77,Involuntária,77,Mais de 2 anos
+C0040,F,Lojas,Operador de Loja,Operacional,Caruaru,2019-04-18,2024-02-03,Pedido de demissão,1905.87,Voluntária,58,Mais de 2 anos
+C0041,M,Comercial,Analista Comercial,Analista,Caruaru,2022-02-17,,,5152.18,,,
+C0042,F,Comercial,Analista Comercial,Analista,Recife,2017-08-04,2024-11-13,Dispensa sem justa causa,3968.92,Involuntária,87,Mais de 2 anos
+C0043,M,Lojas,Operador de Loja,Operacional,Recife,2023-08-10,,,2135.82,,,
+C0044,F,Logística,Auxiliar de Logística,Operacional,Recife,2022-05-03,2024-05-04,Dispensa sem justa causa,1805.89,Involuntária,24,Mais de 2 anos
+C0045,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2021-08-05,,,1936.78,,,
+C0046,M,Lojas,Operador de Loja,Operacional,Petrolina,2019-07-18,,,1944.38,,,
+C0047,M,Lojas,Operador de Loja,Operacional,Caruaru,2020-11-11,2024-02-19,Acordo,2385.94,Involuntária,39,Mais de 2 anos
+C0048,F,Lojas,Operador de Loja,Operacional,Petrolina,2017-10-30,,,1965.1,,,
+C0049,F,Comercial,Analista Comercial,Analista,Recife,2019-01-24,2024-12-11,Dispensa sem justa causa,7008.39,Involuntária,71,Mais de 2 anos
+C0050,F,Lojas,Operador de Loja,Operacional,Caruaru,2023-02-20,2025-03-05,Dispensa sem justa causa,1899.75,Involuntária,25,Mais de 2 anos
+C0051,F,Lojas,Operador de Loja,Operacional,Caruaru,2022-06-04,2025-04-20,Pedido de demissão,1695.73,Voluntária,34,Mais de 2 anos
+C0052,F,Comercial,Analista Comercial,Analista,Recife,2022-08-06,2025-10-23,Pedido de demissão,4405.3,Voluntária,38,Mais de 2 anos
+C0053,F,Lojas,Operador de Loja,Operacional,Caruaru,2022-11-07,2025-08-06,Dispensa sem justa causa,1780.31,Involuntária,33,Mais de 2 anos
+C0054,M,Lojas,Operador de Loja,Operacional,Recife,2022-02-17,2025-07-17,Pedido de demissão,1755.44,Voluntária,41,Mais de 2 anos
+C0055,M,Tecnologia,Analista de Sistemas,Analista,Caruaru,2017-04-18,2024-07-19,Pedido de demissão,5783.74,Voluntária,87,Mais de 2 anos
+C0056,F,Logística,Auxiliar de Logística,Operacional,Recife,2022-06-23,2025-03-27,Pedido de demissão,1892.69,Voluntária,33,Mais de 2 anos
+C0057,M,Comercial,Assistente Comercial,Operacional,Recife,2023-07-27,,,2813.56,,,
+C0058,F,Lojas,Operador de Loja,Operacional,Caruaru,2019-02-16,2024-03-17,Pedido de demissão,1726.81,Voluntária,61,Mais de 2 anos
+C0059,M,Comercial,Assistente Comercial,Operacional,Recife,2019-03-20,2024-03-22,Pedido de demissão,2480.8,Voluntária,60,Mais de 2 anos
+C0060,M,Logística,Analista de Logística,Analista,Recife,2021-07-11,,,4406.42,,,
+C0061,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-07-31,2025-02-17,Pedido de demissão,2003.95,Voluntária,55,Mais de 2 anos
+C0062,F,Lojas,Operador de Loja,Operacional,Recife,2022-11-06,2024-07-10,Acordo,1782.64,Involuntária,20,1 a 2 anos
+C0063,F,Lojas,Operador de Loja,Operacional,Recife,2018-03-18,2024-10-17,Pedido de demissão,2076.51,Voluntária,79,Mais de 2 anos
+C0064,F,Lojas,Operador de Loja,Operacional,Petrolina,2021-03-13,2025-10-04,Pedido de demissão,1948.68,Voluntária,55,Mais de 2 anos
+C0065,M,Lojas,Operador de Loja,Operacional,Caruaru,2021-06-23,,,1942.43,,,
+C0066,F,Lojas,Operador de Loja,Operacional,Recife,2020-11-18,,,1921.4,,,
+C0067,M,Lojas,Operador de Loja,Operacional,Caruaru,2020-01-12,2024-12-20,Dispensa sem justa causa,1665.89,Involuntária,59,Mais de 2 anos
+C0068,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-06-04,,,1991.15,,,
+C0069,M,Logística,Analista de Logística,Analista,Recife,2021-09-06,2025-08-25,Pedido de demissão,4550.91,Voluntária,47,Mais de 2 anos
+C0070,F,Tecnologia,Analista de Sistemas,Analista,Recife,2022-05-15,2025-02-07,Pedido de demissão,6164.73,Voluntária,33,Mais de 2 anos
+C0071,F,Lojas,Operador de Loja,Operacional,Caruaru,2020-09-17,2024-01-04,Dispensa sem justa causa,1857.4,Involuntária,40,Mais de 2 anos
+C0072,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2021-12-25,,,2124.09,,,
+C0073,F,Comercial,Analista Comercial,Analista,Recife,2020-03-20,,,5615.52,,,
+C0074,M,Lojas,Operador de Loja,Operacional,Petrolina,2022-09-26,2025-09-21,Dispensa sem justa causa,2009.42,Involuntária,36,Mais de 2 anos
+C0075,M,Financeiro,Analista Financeiro,Analista,Petrolina,2023-01-02,,,5479.48,,,
+C0076,F,Lojas,Operador de Loja,Operacional,Caruaru,2020-02-08,2025-03-07,Pedido de demissão,1797.54,Voluntária,61,Mais de 2 anos
+C0077,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2017-01-21,2024-11-24,Pedido de demissão,2511.04,Voluntária,94,Mais de 2 anos
+C0078,F,RH,Analista de RH,Analista,Petrolina,2022-03-01,,,5202.37,,,
+C0079,M,Logística,Analista de Logística,Analista,Recife,2017-03-17,2025-11-06,Pedido de demissão,4306.66,Voluntária,104,Mais de 2 anos
+C0080,M,Tecnologia,Analista de Sistemas,Analista,Caruaru,2019-02-02,2025-02-01,Pedido de demissão,7376.02,Voluntária,72,Mais de 2 anos
+C0081,F,Comercial,Assistente Comercial,Operacional,Recife,2022-01-04,2024-11-02,Acordo,2185.96,Involuntária,34,Mais de 2 anos
+C0082,M,Lojas,Líder de Loja,Liderança,Recife,2021-02-26,2024-06-14,Acordo,4284.9,Involuntária,40,Mais de 2 anos
+C0083,F,Tecnologia,Analista de Sistemas,Analista,Recife,2019-06-04,,,5699.01,,,
+C0084,F,RH,Analista de RH,Analista,Caruaru,2022-12-20,,,5023.69,,,
+C0085,M,Financeiro,Controller,Gestão,Recife,2021-06-08,2025-10-13,Acordo,14998.57,Involuntária,52,Mais de 2 anos
+C0086,M,Lojas,Operador de Loja,Operacional,Recife,2019-12-26,2024-05-03,Pedido de demissão,1790.04,Voluntária,53,Mais de 2 anos
+C0087,F,Lojas,Gerente de Loja,Gestão,Recife,2017-05-11,2025-08-22,Dispensa sem justa causa,7237.39,Involuntária,99,Mais de 2 anos
+C0088,M,Comercial,Assistente Comercial,Operacional,Petrolina,2022-06-06,,,3671.92,,,
+C0089,F,Lojas,Líder de Loja,Liderança,Recife,2018-02-19,,,3523.66,,,
+C0090,F,Lojas,Operador de Loja,Operacional,Recife,2018-08-07,2024-07-04,Acordo,1637.14,Involuntária,71,Mais de 2 anos
+C0091,M,Comercial,Assistente Comercial,Operacional,Recife,2020-06-15,2025-12-16,Dispensa sem justa causa,3315.69,Involuntária,66,Mais de 2 anos
+C0092,M,Logística,Analista de Logística,Analista,Caruaru,2018-01-27,,,6803.52,,,
+C0093,M,Lojas,Operador de Loja,Operacional,Petrolina,2020-03-13,,,1841.22,,,
+C0094,M,Lojas,Operador de Loja,Operacional,Recife,2017-07-22,2025-05-08,Dispensa sem justa causa,1974.39,Involuntária,94,Mais de 2 anos
+C0095,F,Lojas,Operador de Loja,Operacional,Caruaru,2022-10-01,2025-01-20,Dispensa sem justa causa,1757.78,Involuntária,27,Mais de 2 anos
+C0096,M,Lojas,Operador de Loja,Operacional,Recife,2022-10-08,2024-06-23,Pedido de demissão,1945.52,Voluntária,20,1 a 2 anos
+C0097,F,Lojas,Líder de Loja,Liderança,Petrolina,2017-11-06,,,3717.69,,,
+C0098,F,Comercial,Analista Comercial,Analista,Recife,2019-11-25,,,7682.15,,,
+C0099,F,Lojas,Operador de Loja,Operacional,Recife,2021-05-05,2024-03-03,Pedido de demissão,1717.52,Voluntária,34,Mais de 2 anos
+C0100,M,Lojas,Operador de Loja,Operacional,Recife,2023-02-07,,,1903.01,,,
+C0101,M,Financeiro,Analista Financeiro,Analista,Recife,2022-04-18,2024-09-19,Pedido de demissão,5136.1,Voluntária,29,Mais de 2 anos
+C0102,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-08-28,2024-11-20,Pedido de demissão,1984.13,Voluntária,87,Mais de 2 anos
+C0103,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2022-12-31,,,2192.76,,,
+C0104,F,Financeiro,Assistente Financeiro,Operacional,Petrolina,2022-03-07,,,2774.38,,,
+C0105,F,Lojas,Operador de Loja,Operacional,Recife,2017-09-12,2025-06-14,Pedido de demissão,2220.29,Voluntária,93,Mais de 2 anos
+C0106,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2019-10-04,,,2028.65,,,
+C0107,F,Logística,Auxiliar de Logística,Operacional,Recife,2018-05-17,,,2090.92,,,
+C0108,F,Logística,Coordenador de Logística,Gestão,Recife,2018-09-14,,,8937.69,,,
+C0109,F,Lojas,Operador de Loja,Operacional,Petrolina,2020-04-09,2025-08-20,Dispensa sem justa causa,1890.97,Involuntária,64,Mais de 2 anos
+C0110,F,Lojas,Gerente de Loja,Gestão,Recife,2018-10-06,,,9080.79,,,
+C0111,M,RH,Coordenador de RH,Gestão,Caruaru,2017-07-03,,,9696.55,,,
+C0112,F,Tecnologia,Analista de Sistemas,Analista,Recife,2018-02-13,,,5935.24,,,
+C0113,F,Lojas,Gerente de Loja,Gestão,Recife,2022-05-24,2024-02-21,Pedido de demissão,6990.81,Voluntária,21,1 a 2 anos
+C0114,F,Lojas,Líder de Loja,Liderança,Recife,2019-11-21,,,3783.45,,,
+C0115,M,Financeiro,Controller,Gestão,Petrolina,2018-09-26,,,13339.8,,,
+C0116,M,Financeiro,Analista Financeiro,Analista,Recife,2020-09-12,,,4999.32,,,
+C0117,F,RH,Analista de RH,Analista,Caruaru,2018-02-22,,,5016.28,,,
+C0118,F,Lojas,Operador de Loja,Operacional,Caruaru,2021-03-31,2024-06-04,Pedido de demissão,1951.97,Voluntária,39,Mais de 2 anos
+C0119,M,Financeiro,Controller,Gestão,Recife,2020-04-10,,,19306.63,,,
+C0120,M,Logística,Auxiliar de Logística,Operacional,Recife,2022-03-30,2024-11-25,Pedido de demissão,1944.03,Voluntária,32,Mais de 2 anos
+C0121,M,Comercial,Analista Comercial,Analista,Recife,2017-06-08,2024-03-23,Pedido de demissão,4511.61,Voluntária,81,Mais de 2 anos
+C0122,M,Lojas,Operador de Loja,Operacional,Recife,2022-01-26,,,1961.62,,,
+C0123,F,Lojas,Líder de Loja,Liderança,Caruaru,2021-09-26,2025-05-23,Pedido de demissão,3970.17,Voluntária,44,Mais de 2 anos
+C0124,M,Lojas,Operador de Loja,Operacional,Recife,2021-08-10,2025-01-04,Dispensa sem justa causa,2085.63,Involuntária,41,Mais de 2 anos
+C0125,M,Comercial,Assistente Comercial,Operacional,Caruaru,2020-07-21,,,2828.45,,,
+C0126,F,Financeiro,Assistente Financeiro,Operacional,Caruaru,2017-08-22,,,2607.13,,,
+C0127,F,Lojas,Operador de Loja,Operacional,Caruaru,2023-01-04,2024-01-02,Dispensa sem justa causa,1930.61,Involuntária,12,1 a 2 anos
+C0128,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2023-05-11,,,2008.21,,,
+C0129,M,Lojas,Operador de Loja,Operacional,Recife,2019-03-29,,,1913.36,,,
+C0130,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-02-07,2025-12-23,Pedido de demissão,2047.98,Voluntária,70,Mais de 2 anos
+C0131,F,Lojas,Líder de Loja,Liderança,Recife,2018-09-15,,,4128.93,,,
+C0132,M,Logística,Analista de Logística,Analista,Caruaru,2020-05-10,,,4716.25,,,
+C0133,M,Lojas,Operador de Loja,Operacional,Recife,2018-07-13,2025-11-05,Acordo,1946.79,Involuntária,88,Mais de 2 anos
+C0134,M,Financeiro,Analista Financeiro,Analista,Petrolina,2017-12-19,,,6267.5,,,
+C0135,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2021-04-30,,,1872.78,,,
+C0136,M,Lojas,Operador de Loja,Operacional,Recife,2021-08-19,,,2005.5,,,
+C0137,F,Financeiro,Assistente Financeiro,Operacional,Recife,2021-07-23,,,2733.44,,,
+C0138,M,Comercial,Assistente Comercial,Operacional,Recife,2019-12-20,2025-09-16,Pedido de demissão,2888.78,Voluntária,69,Mais de 2 anos
+C0139,F,Lojas,Operador de Loja,Operacional,Recife,2019-03-31,2024-04-25,Dispensa sem justa causa,1722.93,Involuntária,61,Mais de 2 anos
+C0140,M,Lojas,Operador de Loja,Operacional,Caruaru,2018-01-27,2025-01-14,Dispensa sem justa causa,2156.1,Involuntária,84,Mais de 2 anos
+C0141,F,Tecnologia,Coordenador de TI,Gestão,Recife,2021-07-22,2024-03-04,Pedido de demissão,13871.96,Voluntária,32,Mais de 2 anos
+C0142,F,Financeiro,Assistente Financeiro,Operacional,Caruaru,2017-08-25,,,2687.18,,,
+C0143,M,Comercial,Gerente Comercial,Gestão,Petrolina,2018-07-13,,,13332.5,,,
+C0144,F,Logística,Analista de Logística,Analista,Recife,2019-10-14,2025-09-19,Pedido de demissão,4025.87,Voluntária,71,Mais de 2 anos
+C0145,M,Lojas,Operador de Loja,Operacional,Recife,2023-02-04,,,1994.18,,,
+C0146,M,Tecnologia,Analista de Sistemas,Analista,Caruaru,2022-10-14,2024-06-26,Pedido de demissão,5437.28,Voluntária,20,1 a 2 anos
+C0147,F,Lojas,Operador de Loja,Operacional,Recife,2022-04-17,2024-02-10,Pedido de demissão,1671.33,Voluntária,22,1 a 2 anos
+C0148,M,Comercial,Analista Comercial,Analista,Recife,2022-10-18,,,4786.22,,,
+C0149,F,Lojas,Operador de Loja,Operacional,Recife,2023-03-26,2025-04-24,Pedido de demissão,1874.09,Voluntária,25,Mais de 2 anos
+C0150,F,Tecnologia,Analista de Sistemas,Analista,Recife,2018-09-15,2025-03-27,Pedido de demissão,6986.15,Voluntária,78,Mais de 2 anos
+C0151,M,Lojas,Líder de Loja,Liderança,Petrolina,2017-05-10,2024-09-05,Pedido de demissão,3427.62,Voluntária,88,Mais de 2 anos
+C0152,F,Lojas,Operador de Loja,Operacional,Petrolina,2020-02-03,2025-11-01,Pedido de demissão,1951.61,Voluntária,69,Mais de 2 anos
+C0153,M,Comercial,Analista Comercial,Analista,Recife,2019-04-12,2025-02-18,Acordo,4272.0,Involuntária,70,Mais de 2 anos
+C0154,F,Tecnologia,Analista de Sistemas,Analista,Petrolina,2018-07-07,2024-08-25,Dispensa sem justa causa,5960.82,Involuntária,73,Mais de 2 anos
+C0155,F,Lojas,Operador de Loja,Operacional,Recife,2022-08-08,,,1715.28,,,
+C0156,F,Lojas,Operador de Loja,Operacional,Recife,2019-08-02,2024-08-05,Pedido de demissão,1871.71,Voluntária,60,Mais de 2 anos
+C0157,M,Logística,Auxiliar de Logística,Operacional,Recife,2022-06-14,,,2104.13,,,
+C0158,F,Tecnologia,Desenvolvedor,Analista,Recife,2021-08-02,2024-09-08,Pedido de demissão,6972.22,Voluntária,37,Mais de 2 anos
+C0159,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2019-05-06,,,1824.34,,,
+C0160,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2023-11-26,2024-07-21,Pedido de demissão,1986.59,Voluntária,8,6 a 12 meses
+C0161,M,Tecnologia,Analista de Sistemas,Analista,Recife,2017-07-15,2025-01-17,Pedido de demissão,5491.42,Voluntária,90,Mais de 2 anos
+C0162,M,RH,Assistente de RH,Operacional,Caruaru,2018-09-16,2025-05-27,Pedido de demissão,3052.85,Voluntária,80,Mais de 2 anos
+C0163,F,Lojas,Gerente de Loja,Gestão,Caruaru,2018-07-19,2024-10-01,Pedido de demissão,8049.3,Voluntária,75,Mais de 2 anos
+C0164,F,Logística,Analista de Logística,Analista,Recife,2021-01-18,2024-05-05,Acordo,3621.89,Involuntária,40,Mais de 2 anos
+C0165,F,Logística,Analista de Logística,Analista,Recife,2021-09-01,,,3973.32,,,
+C0166,M,Lojas,Líder de Loja,Liderança,Petrolina,2018-04-26,2024-04-26,Dispensa sem justa causa,3578.04,Involuntária,72,Mais de 2 anos
+C0167,F,Comercial,Gerente Comercial,Gestão,Recife,2021-07-20,,,12346.49,,,
+C0168,M,Lojas,Operador de Loja,Operacional,Recife,2023-09-11,,,2026.21,,,
+C0169,M,Lojas,Operador de Loja,Operacional,Petrolina,2017-06-02,2024-07-16,Pedido de demissão,1886.58,Voluntária,85,Mais de 2 anos
+C0170,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-06-10,2024-02-27,Dispensa sem justa causa,2171.8,Involuntária,80,Mais de 2 anos
+C0171,M,Lojas,Operador de Loja,Operacional,Recife,2021-12-11,2024-08-03,Dispensa sem justa causa,2175.05,Involuntária,32,Mais de 2 anos
+C0172,F,Lojas,Operador de Loja,Operacional,Recife,2020-10-17,,,1870.38,,,
+C0173,F,Lojas,Operador de Loja,Operacional,Recife,2019-09-26,2024-05-21,Acordo,2016.76,Involuntária,56,Mais de 2 anos
+C0174,F,Financeiro,Analista Financeiro,Analista,Caruaru,2018-02-06,,,5252.4,,,
+C0175,M,Lojas,Líder de Loja,Liderança,Recife,2017-05-06,,,4112.89,,,
+C0176,M,Lojas,Operador de Loja,Operacional,Caruaru,2018-05-30,2025-12-17,Dispensa sem justa causa,1945.44,Involuntária,91,Mais de 2 anos
+C0177,F,Lojas,Operador de Loja,Operacional,Recife,2020-01-22,2025-10-09,Acordo,1955.08,Involuntária,69,Mais de 2 anos
+C0178,M,Financeiro,Controller,Gestão,Recife,2021-09-12,,,16294.17,,,
+C0179,M,Lojas,Operador de Loja,Operacional,Petrolina,2020-06-23,2024-11-17,Pedido de demissão,1945.41,Voluntária,53,Mais de 2 anos
+C0180,F,Lojas,Operador de Loja,Operacional,Petrolina,2017-06-20,,,2019.11,,,
+C0181,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-04-27,,,2143.03,,,
+C0182,M,Lojas,Operador de Loja,Operacional,Caruaru,2021-05-29,2025-04-02,Pedido de demissão,1929.01,Voluntária,47,Mais de 2 anos
+C0183,M,Tecnologia,Desenvolvedor,Analista,Recife,2020-07-13,2024-09-25,Dispensa sem justa causa,7150.25,Involuntária,50,Mais de 2 anos
+C0184,M,Lojas,Operador de Loja,Operacional,Recife,2022-03-21,2024-05-22,Pedido de demissão,1838.53,Voluntária,26,Mais de 2 anos
+C0185,F,Lojas,Operador de Loja,Operacional,Caruaru,2023-03-02,2025-03-07,Pedido de demissão,1879.25,Voluntária,24,Mais de 2 anos
+C0186,M,Logística,Analista de Logística,Analista,Recife,2019-02-26,,,3959.59,,,
+C0187,M,Lojas,Operador de Loja,Operacional,Recife,2022-09-10,,,2106.02,,,
+C0188,M,Comercial,Analista Comercial,Analista,Caruaru,2018-09-07,,,5289.24,,,
+C0189,M,Lojas,Operador de Loja,Operacional,Recife,2018-08-25,,,1797.32,,,
+C0190,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2023-03-19,2025-10-23,Pedido de demissão,1977.2,Voluntária,31,Mais de 2 anos
+C0191,M,Comercial,Assistente Comercial,Operacional,Petrolina,2019-11-05,,,2566.67,,,
+C0192,M,Lojas,Operador de Loja,Operacional,Recife,2023-12-12,2024-02-10,Pedido de demissão,2048.53,Voluntária,2,Até 3 meses
+C0193,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-06-01,,,2045.02,,,
+C0194,M,Comercial,Gerente Comercial,Gestão,Recife,2019-02-03,,,13543.44,,,
+C0195,M,RH,Assistente de RH,Operacional,Petrolina,2021-11-19,2025-10-14,Pedido de demissão,3575.74,Voluntária,47,Mais de 2 anos
+C0196,F,Lojas,Operador de Loja,Operacional,Recife,2023-03-02,,,1975.16,,,
+C0197,F,Tecnologia,Analista de Sistemas,Analista,Recife,2018-08-27,2024-04-03,Pedido de demissão,6574.19,Voluntária,68,Mais de 2 anos
+C0198,M,Lojas,Operador de Loja,Operacional,Recife,2021-07-23,,,2085.17,,,
+C0199,M,Logística,Auxiliar de Logística,Operacional,Recife,2018-03-20,,,2105.69,,,
+C0200,F,Lojas,Operador de Loja,Operacional,Caruaru,2017-10-30,,,1821.45,,,
+C0201,F,RH,Analista de RH,Analista,Petrolina,2020-01-11,2024-02-13,Acordo,5672.0,Involuntária,49,Mais de 2 anos
+C0202,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-10-12,,,2244.49,,,
+C0203,F,Lojas,Operador de Loja,Operacional,Recife,2017-05-25,2024-11-22,Pedido de demissão,1919.93,Voluntária,90,Mais de 2 anos
+C0204,M,Tecnologia,Analista de Sistemas,Analista,Recife,2021-09-11,2024-05-01,Dispensa sem justa causa,6287.88,Involuntária,32,Mais de 2 anos
+C0205,M,Lojas,Operador de Loja,Operacional,Caruaru,2022-07-25,,,1734.1,,,
+C0206,M,Logística,Auxiliar de Logística,Operacional,Recife,2021-08-09,2025-02-17,Pedido de demissão,1946.42,Voluntária,42,Mais de 2 anos
+C0207,M,Lojas,Gerente de Loja,Gestão,Caruaru,2021-04-05,2025-03-21,Pedido de demissão,9164.32,Voluntária,47,Mais de 2 anos
+C0208,F,Logística,Coordenador de Logística,Gestão,Petrolina,2023-08-15,2025-11-02,Pedido de demissão,8229.86,Voluntária,27,Mais de 2 anos
+C0209,F,Financeiro,Assistente Financeiro,Operacional,Petrolina,2022-03-29,,,3075.27,,,
+C0210,F,Lojas,Operador de Loja,Operacional,Caruaru,2019-01-30,,,2066.17,,,
+C0211,M,Lojas,Operador de Loja,Operacional,Petrolina,2017-10-03,2024-05-05,Dispensa sem justa causa,1899.91,Involuntária,79,Mais de 2 anos
+C0212,M,Lojas,Operador de Loja,Operacional,Recife,2022-11-05,,,1898.15,,,
+C0213,F,Lojas,Operador de Loja,Operacional,Caruaru,2019-06-11,2025-11-02,Dispensa sem justa causa,1715.9,Involuntária,77,Mais de 2 anos
+C0214,M,Lojas,Operador de Loja,Operacional,Recife,2018-06-25,2024-04-01,Pedido de demissão,1837.6,Voluntária,70,Mais de 2 anos
+C0215,F,Lojas,Operador de Loja,Operacional,Caruaru,2021-01-19,,,1890.72,,,
+C0216,M,Tecnologia,Desenvolvedor,Analista,Petrolina,2019-06-02,,,6219.13,,,
+C0217,M,Tecnologia,Desenvolvedor,Analista,Caruaru,2019-04-23,,,6950.18,,,
+C0218,M,Lojas,Operador de Loja,Operacional,Recife,2019-01-23,,,1811.08,,,
+C0219,F,Tecnologia,Desenvolvedor,Analista,Petrolina,2021-09-17,2024-01-12,Pedido de demissão,6435.43,Voluntária,28,Mais de 2 anos
+C0220,M,Comercial,Analista Comercial,Analista,Petrolina,2022-03-10,,,4460.6,,,
+C0221,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-06-08,,,2116.73,,,
+C0222,M,Comercial,Analista Comercial,Analista,Recife,2020-06-12,,,4406.83,,,
+C0223,F,Lojas,Operador de Loja,Operacional,Recife,2020-01-07,2024-02-17,Pedido de demissão,1789.68,Voluntária,49,Mais de 2 anos
+C0224,M,Lojas,Operador de Loja,Operacional,Recife,2018-02-03,2025-02-14,Pedido de demissão,1718.28,Voluntária,84,Mais de 2 anos
+C0225,M,Logística,Auxiliar de Logística,Operacional,Recife,2022-03-30,2024-11-01,Pedido de demissão,2072.82,Voluntária,32,Mais de 2 anos
+C0226,M,Financeiro,Assistente Financeiro,Operacional,Recife,2023-07-22,2024-08-09,Dispensa sem justa causa,2427.25,Involuntária,13,1 a 2 anos
+C0227,F,RH,Assistente de RH,Operacional,Recife,2017-07-25,2025-08-24,Pedido de demissão,2625.46,Voluntária,97,Mais de 2 anos
+C0228,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-01-02,,,2579.14,,,
+C0229,F,Lojas,Operador de Loja,Operacional,Recife,2018-10-13,2025-06-04,Pedido de demissão,2067.23,Voluntária,80,Mais de 2 anos
+C0230,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2020-08-16,2024-01-02,Dispensa sem justa causa,2418.29,Involuntária,41,Mais de 2 anos
+C0231,F,Lojas,Gerente de Loja,Gestão,Recife,2019-05-10,2025-02-19,Pedido de demissão,8816.98,Voluntária,69,Mais de 2 anos
+C0232,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-11-27,2025-07-18,Pedido de demissão,2614.72,Voluntária,56,Mais de 2 anos
+C0233,M,Tecnologia,Desenvolvedor,Analista,Recife,2020-05-01,,,5995.11,,,
+C0234,M,Comercial,Analista Comercial,Analista,Petrolina,2021-04-06,2024-09-01,Pedido de demissão,5293.89,Voluntária,41,Mais de 2 anos
+C0235,M,Lojas,Operador de Loja,Operacional,Petrolina,2018-07-25,,,1783.4,,,
+C0236,F,Lojas,Operador de Loja,Operacional,Caruaru,2017-02-15,,,2175.24,,,
+C0237,F,Lojas,Operador de Loja,Operacional,Recife,2020-11-04,,,1865.26,,,
+C0238,M,Lojas,Operador de Loja,Operacional,Recife,2020-04-19,2024-06-25,Pedido de demissão,1832.86,Voluntária,50,Mais de 2 anos
+C0239,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-03-29,,,2287.28,,,
+C0240,F,Lojas,Operador de Loja,Operacional,Recife,2021-04-27,2025-04-01,Pedido de demissão,2091.48,Voluntária,48,Mais de 2 anos
+C0241,F,Lojas,Operador de Loja,Operacional,Recife,2019-05-17,,,1825.46,,,
+C0242,M,Logística,Auxiliar de Logística,Operacional,Recife,2022-11-19,2025-04-15,Pedido de demissão,2090.36,Voluntária,29,Mais de 2 anos
+C0243,F,Lojas,Operador de Loja,Operacional,Recife,2018-01-25,,,2716.96,,,
+C0244,M,Logística,Auxiliar de Logística,Operacional,Recife,2018-12-15,,,2112.37,,,
+C0245,F,Comercial,Assistente Comercial,Operacional,Caruaru,2019-10-02,2025-11-05,Dispensa sem justa causa,2506.47,Involuntária,73,Mais de 2 anos
+C0246,M,Lojas,Líder de Loja,Liderança,Recife,2019-12-11,,,4438.31,,,
+C0247,F,Logística,Auxiliar de Logística,Operacional,Recife,2021-06-01,2024-06-25,Dispensa sem justa causa,1781.9,Involuntária,36,Mais de 2 anos
+C0248,F,RH,Assistente de RH,Operacional,Petrolina,2023-11-24,,,2953.36,,,
+C0249,M,Lojas,Operador de Loja,Operacional,Petrolina,2017-11-30,2025-08-16,Dispensa sem justa causa,2084.19,Involuntária,93,Mais de 2 anos
+C0250,M,Tecnologia,Desenvolvedor,Analista,Caruaru,2020-07-05,,,7305.09,,,
+C0251,M,Lojas,Operador de Loja,Operacional,Recife,2019-09-22,,,1899.04,,,
+C0252,M,Lojas,Operador de Loja,Operacional,Recife,2018-04-08,2024-05-07,Pedido de demissão,1997.43,Voluntária,73,Mais de 2 anos
+C0253,M,Lojas,Operador de Loja,Operacional,Caruaru,2022-12-15,2024-06-17,Pedido de demissão,1883.44,Voluntária,18,1 a 2 anos
+C0254,F,Lojas,Operador de Loja,Operacional,Recife,2018-09-01,2024-03-01,Pedido de demissão,1889.46,Voluntária,66,Mais de 2 anos
+C0255,F,Lojas,Operador de Loja,Operacional,Recife,2023-12-07,2024-03-11,Dispensa sem justa causa,2014.44,Involuntária,3,3 a 6 meses
+C0256,F,Lojas,Operador de Loja,Operacional,Caruaru,2023-06-24,,,2435.33,,,
+C0257,M,Lojas,Operador de Loja,Operacional,Caruaru,2018-05-08,,,1974.2,,,
+C0258,F,Lojas,Líder de Loja,Liderança,Petrolina,2023-12-02,,,4005.26,,,
+C0259,F,Financeiro,Assistente Financeiro,Operacional,Petrolina,2023-04-03,2024-04-03,Pedido de demissão,2530.45,Voluntária,12,1 a 2 anos
+C0260,F,Lojas,Operador de Loja,Operacional,Recife,2022-05-18,,,1889.94,,,
+C0261,F,Lojas,Operador de Loja,Operacional,Recife,2017-09-07,2024-05-02,Pedido de demissão,1808.52,Voluntária,80,Mais de 2 anos
+C0262,F,RH,Coordenador de RH,Gestão,Petrolina,2023-02-21,,,11326.76,,,
+C0263,M,Comercial,Assistente Comercial,Operacional,Recife,2020-07-05,2024-06-12,Dispensa sem justa causa,2369.77,Involuntária,47,Mais de 2 anos
+C0264,M,Lojas,Operador de Loja,Operacional,Caruaru,2022-06-25,2025-11-14,Pedido de demissão,2203.74,Voluntária,41,Mais de 2 anos
+C0265,M,Comercial,Analista Comercial,Analista,Recife,2018-11-03,,,5276.07,,,
+C0266,M,Lojas,Operador de Loja,Operacional,Recife,2017-06-22,2024-12-13,Pedido de demissão,1952.16,Voluntária,90,Mais de 2 anos
+C0267,M,Comercial,Assistente Comercial,Operacional,Recife,2019-04-05,2024-11-09,Pedido de demissão,2689.56,Voluntária,67,Mais de 2 anos
+C0268,F,Tecnologia,Desenvolvedor,Analista,Recife,2023-02-03,2025-12-12,Pedido de demissão,6636.47,Voluntária,34,Mais de 2 anos
+C0269,F,Lojas,Operador de Loja,Operacional,Recife,2019-11-28,,,1806.72,,,
+C0270,F,Financeiro,Assistente Financeiro,Operacional,Recife,2021-07-30,,,2592.46,,,
+C0271,F,Comercial,Analista Comercial,Analista,Recife,2019-02-23,,,4391.74,,,
+C0272,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-11-10,2025-08-03,Dispensa sem justa causa,2025.91,Involuntária,93,Mais de 2 anos
+C0273,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-02-06,,,2094.53,,,
+C0274,M,Lojas,Operador de Loja,Operacional,Caruaru,2020-02-12,2025-10-08,Dispensa sem justa causa,1789.13,Involuntária,68,Mais de 2 anos
+C0275,F,Financeiro,Assistente Financeiro,Operacional,Caruaru,2020-05-30,,,2631.94,,,
+C0276,F,Lojas,Gerente de Loja,Gestão,Recife,2017-08-01,2024-03-10,Dispensa sem justa causa,8887.9,Involuntária,79,Mais de 2 anos
+C0277,F,Lojas,Líder de Loja,Liderança,Recife,2017-07-05,,,4110.71,,,
+C0278,F,Logística,Auxiliar de Logística,Operacional,Recife,2023-02-03,2024-09-18,Dispensa sem justa causa,1883.05,Involuntária,19,1 a 2 anos
+C0279,F,Lojas,Operador de Loja,Operacional,Petrolina,2019-09-28,2024-10-03,Pedido de demissão,1830.44,Voluntária,61,Mais de 2 anos
+C0280,F,Tecnologia,Desenvolvedor,Analista,Recife,2022-11-19,,,8618.32,,,
+C0281,F,Tecnologia,Analista de Sistemas,Analista,Recife,2017-06-20,2024-08-07,Dispensa sem justa causa,6577.21,Involuntária,86,Mais de 2 anos
+C0282,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2021-01-20,,,2188.62,,,
+C0283,F,Lojas,Operador de Loja,Operacional,Recife,2017-06-26,,,1976.82,,,
+C0284,F,Lojas,Operador de Loja,Operacional,Recife,2022-11-01,2024-09-08,Dispensa sem justa causa,1810.47,Involuntária,22,1 a 2 anos
+C0285,M,Lojas,Operador de Loja,Operacional,Recife,2022-07-22,2024-01-05,Dispensa sem justa causa,1835.45,Involuntária,18,1 a 2 anos
+C0286,F,Lojas,Operador de Loja,Operacional,Recife,2023-03-11,,,1880.51,,,
+C0287,M,Lojas,Líder de Loja,Liderança,Petrolina,2019-04-14,2025-08-25,Pedido de demissão,3524.71,Voluntária,76,Mais de 2 anos
+C0288,M,Lojas,Operador de Loja,Operacional,Petrolina,2021-11-05,,,2544.29,,,
+C0289,F,Lojas,Operador de Loja,Operacional,Petrolina,2023-10-13,2024-02-17,Pedido de demissão,1920.76,Voluntária,4,3 a 6 meses
+C0290,F,Comercial,Assistente Comercial,Operacional,Recife,2019-09-22,,,2367.2,,,
+C0291,F,Lojas,Operador de Loja,Operacional,Recife,2018-05-18,2025-05-07,Dispensa sem justa causa,2107.65,Involuntária,84,Mais de 2 anos
+C0292,M,Tecnologia,Analista de Sistemas,Analista,Caruaru,2017-09-08,2024-04-26,Pedido de demissão,7653.32,Voluntária,79,Mais de 2 anos
+C0293,M,Lojas,Líder de Loja,Liderança,Caruaru,2017-05-31,,,3476.31,,,
+C0294,M,Tecnologia,Analista de Sistemas,Analista,Recife,2019-11-19,,,5804.25,,,
+C0295,M,Lojas,Operador de Loja,Operacional,Caruaru,2020-05-14,2024-05-09,Dispensa sem justa causa,1813.61,Involuntária,48,Mais de 2 anos
+C0296,M,Lojas,Líder de Loja,Liderança,Recife,2023-08-12,,,3536.56,,,
+C0297,F,Tecnologia,Analista de Sistemas,Analista,Petrolina,2019-10-14,,,5336.45,,,
+C0298,M,Financeiro,Controller,Gestão,Petrolina,2017-04-02,,,14791.47,,,
+C0299,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2019-09-01,2024-01-05,Pedido de demissão,1831.68,Voluntária,52,Mais de 2 anos
+C0300,M,Tecnologia,Desenvolvedor,Analista,Recife,2021-01-02,,,6366.94,,,
+C0301,M,Lojas,Líder de Loja,Liderança,Recife,2021-06-27,2024-11-22,Dispensa sem justa causa,4235.97,Involuntária,41,Mais de 2 anos
+C0302,M,Lojas,Líder de Loja,Liderança,Recife,2022-11-26,2025-10-17,Dispensa sem justa causa,3665.04,Involuntária,35,Mais de 2 anos
+C0303,F,Lojas,Operador de Loja,Operacional,Recife,2018-10-11,2024-02-08,Pedido de demissão,1776.11,Voluntária,64,Mais de 2 anos
+C0304,F,Lojas,Operador de Loja,Operacional,Caruaru,2019-10-13,2025-07-14,Pedido de demissão,1966.77,Voluntária,69,Mais de 2 anos
+C0305,M,Tecnologia,Analista de Sistemas,Analista,Recife,2018-10-13,,,6612.4,,,
+C0306,M,Logística,Auxiliar de Logística,Operacional,Recife,2019-04-22,,,1938.64,,,
+C0307,F,Logística,Auxiliar de Logística,Operacional,Recife,2017-04-29,,,1845.36,,,
+C0308,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-10-31,,,2013.15,,,
+C0309,M,Logística,Auxiliar de Logística,Operacional,Recife,2018-09-25,,,1889.55,,,
+C0310,M,Lojas,Operador de Loja,Operacional,Recife,2021-08-07,,,2217.96,,,
+C0311,F,Lojas,Operador de Loja,Operacional,Recife,2017-12-18,,,1718.31,,,
+C0312,F,Lojas,Operador de Loja,Operacional,Recife,2018-06-06,2024-07-14,Pedido de demissão,1875.34,Voluntária,73,Mais de 2 anos
+C0313,F,RH,Analista de RH,Analista,Recife,2022-02-13,,,5089.16,,,
+C0314,F,RH,Assistente de RH,Operacional,Petrolina,2021-12-05,,,2955.37,,,
+C0315,M,Financeiro,Analista Financeiro,Analista,Caruaru,2023-06-08,2024-04-25,Dispensa sem justa causa,6378.92,Involuntária,10,6 a 12 meses
+C0316,M,Lojas,Operador de Loja,Operacional,Recife,2023-05-20,,,1962.06,,,
+C0317,F,Lojas,Operador de Loja,Operacional,Recife,2019-05-31,2024-03-24,Pedido de demissão,1918.95,Voluntária,58,Mais de 2 anos
+C0318,F,Lojas,Líder de Loja,Liderança,Recife,2018-04-17,2024-08-22,Dispensa sem justa causa,4164.69,Involuntária,76,Mais de 2 anos
+C0319,F,Lojas,Operador de Loja,Operacional,Petrolina,2019-01-02,,,1904.63,,,
+C0320,M,Comercial,Assistente Comercial,Operacional,Recife,2018-03-29,2025-04-15,Pedido de demissão,2360.21,Voluntária,85,Mais de 2 anos
+C0321,M,Comercial,Analista Comercial,Analista,Petrolina,2022-04-29,,,4691.44,,,
+C0322,M,Logística,Auxiliar de Logística,Operacional,Recife,2021-03-29,2025-01-05,Pedido de demissão,1877.01,Voluntária,46,Mais de 2 anos
+C0323,F,Lojas,Operador de Loja,Operacional,Recife,2018-08-01,2025-10-07,Dispensa sem justa causa,1891.2,Involuntária,86,Mais de 2 anos
+C0324,F,Lojas,Operador de Loja,Operacional,Petrolina,2017-08-09,2025-06-10,Pedido de demissão,2137.59,Voluntária,94,Mais de 2 anos
+C0325,M,Financeiro,Analista Financeiro,Analista,Recife,2019-09-19,,,5878.25,,,
+C0326,M,Lojas,Operador de Loja,Operacional,Petrolina,2023-07-15,,,2089.06,,,
+C0327,F,Lojas,Operador de Loja,Operacional,Petrolina,2019-03-05,,,2068.72,,,
+C0328,M,Comercial,Gerente Comercial,Gestão,Recife,2023-09-18,2024-08-16,Dispensa sem justa causa,13109.5,Involuntária,11,6 a 12 meses
+C0329,F,Lojas,Operador de Loja,Operacional,Recife,2021-08-30,2024-07-07,Acordo,1676.53,Involuntária,35,Mais de 2 anos
+C0330,M,Lojas,Operador de Loja,Operacional,Caruaru,2021-12-10,,,2025.27,,,
+C0331,F,Financeiro,Assistente Financeiro,Operacional,Recife,2017-08-26,,,2835.29,,,
+C0332,M,Logística,Analista de Logística,Analista,Petrolina,2022-05-29,,,4914.34,,,
+C0333,M,Comercial,Assistente Comercial,Operacional,Recife,2019-11-01,,,2751.6,,,
+C0334,F,Lojas,Operador de Loja,Operacional,Recife,2021-02-07,2024-02-04,Acordo,1965.16,Involuntária,36,Mais de 2 anos
+C0335,M,Comercial,Gerente Comercial,Gestão,Recife,2019-02-03,2024-10-22,Acordo,14479.13,Involuntária,68,Mais de 2 anos
+C0336,F,Lojas,Operador de Loja,Operacional,Caruaru,2020-09-07,,,1745.24,,,
+C0337,M,Lojas,Operador de Loja,Operacional,Caruaru,2021-12-25,2024-12-11,Pedido de demissão,1943.39,Voluntária,36,Mais de 2 anos
+C0338,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-07-28,,,2000.82,,,
+C0339,F,Logística,Auxiliar de Logística,Operacional,Recife,2020-02-25,,,1816.37,,,
+C0340,M,Logística,Auxiliar de Logística,Operacional,Recife,2018-05-28,,,2248.34,,,
+C0341,F,RH,Assistente de RH,Operacional,Recife,2017-10-04,,,2941.75,,,
+C0342,M,Lojas,Operador de Loja,Operacional,Caruaru,2018-09-18,2025-05-24,Pedido de demissão,1714.66,Voluntária,80,Mais de 2 anos
+C0343,M,Lojas,Operador de Loja,Operacional,Recife,2019-06-20,,,1832.27,,,
+C0344,F,Comercial,Assistente Comercial,Operacional,Recife,2022-04-19,,,2705.25,,,
+C0345,F,Lojas,Operador de Loja,Operacional,Recife,2019-03-07,2024-09-25,Pedido de demissão,2088.45,Voluntária,66,Mais de 2 anos
+C0346,F,Lojas,Operador de Loja,Operacional,Recife,2023-11-04,2024-04-16,Dispensa sem justa causa,1916.11,Involuntária,5,3 a 6 meses
+C0347,F,Logística,Auxiliar de Logística,Operacional,Recife,2019-02-04,,,2172.69,,,
+C0348,F,Lojas,Operador de Loja,Operacional,Recife,2017-11-01,2024-06-08,Dispensa sem justa causa,1817.05,Involuntária,79,Mais de 2 anos
+C0349,F,Lojas,Operador de Loja,Operacional,Petrolina,2020-04-12,2024-05-26,Dispensa sem justa causa,1968.1,Involuntária,49,Mais de 2 anos
+C0350,M,Lojas,Operador de Loja,Operacional,Recife,2020-12-23,2024-05-14,Pedido de demissão,1683.59,Voluntária,41,Mais de 2 anos
+C0351,F,Lojas,Operador de Loja,Operacional,Petrolina,2021-04-06,,,2063.52,,,
+C0352,M,Lojas,Operador de Loja,Operacional,Recife,2023-07-03,2024-08-07,Dispensa sem justa causa,1719.45,Involuntária,13,1 a 2 anos
+C0353,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-12-18,,,2052.77,,,
+C0354,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2022-12-19,,,1877.91,,,
+C0355,F,Lojas,Operador de Loja,Operacional,Caruaru,2021-02-08,2024-09-18,Pedido de demissão,1708.15,Voluntária,43,Mais de 2 anos
+C0356,F,Lojas,Operador de Loja,Operacional,Recife,2020-04-18,,,1893.14,,,
+C0357,F,RH,Assistente de RH,Operacional,Petrolina,2018-03-07,,,3449.5,,,
+C0358,M,Lojas,Operador de Loja,Operacional,Recife,2018-01-09,2025-04-13,Pedido de demissão,1782.19,Voluntária,87,Mais de 2 anos
+C0359,F,Lojas,Líder de Loja,Liderança,Caruaru,2018-02-10,,,3742.61,,,
+C0360,M,Lojas,Operador de Loja,Operacional,Caruaru,2018-05-11,,,2264.33,,,
+C0361,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2018-05-07,2025-10-21,Pedido de demissão,2104.75,Voluntária,89,Mais de 2 anos
+C0362,F,Lojas,Operador de Loja,Operacional,Recife,2017-12-24,2024-07-12,Pedido de demissão,1890.15,Voluntária,79,Mais de 2 anos
+C0363,F,Logística,Analista de Logística,Analista,Recife,2021-04-28,,,3880.16,,,
+C0364,F,Tecnologia,Analista de Sistemas,Analista,Recife,2021-02-23,,,5900.53,,,
+C0365,F,Tecnologia,Desenvolvedor,Analista,Recife,2022-03-30,2025-03-18,Dispensa sem justa causa,7965.87,Involuntária,36,Mais de 2 anos
+C0366,M,Comercial,Analista Comercial,Analista,Petrolina,2019-04-12,,,5248.56,,,
+C0367,M,Lojas,Gerente de Loja,Gestão,Caruaru,2023-01-02,2024-12-16,Dispensa sem justa causa,7659.22,Involuntária,23,1 a 2 anos
+C0368,M,Comercial,Assistente Comercial,Operacional,Petrolina,2020-02-09,,,2442.88,,,
+C0369,M,Tecnologia,Analista de Sistemas,Analista,Recife,2020-05-29,2024-10-21,Pedido de demissão,6678.15,Voluntária,53,Mais de 2 anos
+C0370,F,Comercial,Assistente Comercial,Operacional,Recife,2022-08-09,,,2404.12,,,
+C0371,M,Lojas,Operador de Loja,Operacional,Caruaru,2019-03-19,,,2159.59,,,
+C0372,F,Comercial,Analista Comercial,Analista,Recife,2017-08-11,,,5076.44,,,
+C0373,F,Lojas,Operador de Loja,Operacional,Recife,2020-03-30,2025-04-27,Pedido de demissão,2019.24,Voluntária,61,Mais de 2 anos
+C0374,F,Lojas,Operador de Loja,Operacional,Petrolina,2023-04-19,,,1955.61,,,
+C0375,M,Logística,Auxiliar de Logística,Operacional,Recife,2021-12-06,,,2058.05,,,
+C0376,M,RH,Assistente de RH,Operacional,Recife,2021-10-03,2024-11-16,Dispensa sem justa causa,2611.01,Involuntária,37,Mais de 2 anos
+C0377,F,Lojas,Operador de Loja,Operacional,Recife,2023-12-19,,,1867.93,,,
+C0378,M,Tecnologia,Desenvolvedor,Analista,Caruaru,2018-10-08,,,6172.48,,,
+C0379,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2020-12-27,2025-05-26,Pedido de demissão,7022.88,Voluntária,53,Mais de 2 anos
+C0380,M,Lojas,Operador de Loja,Operacional,Recife,2019-11-01,,,2094.12,,,
+C0381,F,Financeiro,Assistente Financeiro,Operacional,Petrolina,2022-08-21,,,2618.0,,,
+C0382,F,Lojas,Operador de Loja,Operacional,Recife,2017-11-04,2024-04-08,Pedido de demissão,1992.56,Voluntária,77,Mais de 2 anos
+C0383,M,Lojas,Operador de Loja,Operacional,Petrolina,2022-08-08,2024-02-23,Pedido de demissão,2399.91,Voluntária,18,1 a 2 anos
+C0384,F,Lojas,Operador de Loja,Operacional,Recife,2023-11-21,,,1766.22,,,
+C0385,F,Lojas,Operador de Loja,Operacional,Recife,2018-10-19,,,2040.6,,,
+C0386,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2019-01-06,,,2051.57,,,
+C0387,F,Lojas,Operador de Loja,Operacional,Caruaru,2017-08-28,,,1961.41,,,
+C0388,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2023-10-23,,,2259.1,,,
+C0389,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-03-27,,,2150.81,,,
+C0390,F,Lojas,Operador de Loja,Operacional,Recife,2018-03-05,2024-11-27,Pedido de demissão,1867.12,Voluntária,80,Mais de 2 anos
+C0391,F,Lojas,Líder de Loja,Liderança,Recife,2018-09-11,2024-03-24,Dispensa sem justa causa,3911.06,Involuntária,66,Mais de 2 anos
+C0392,M,Logística,Auxiliar de Logística,Operacional,Recife,2019-01-26,,,2232.5,,,
+C0393,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2021-09-17,2025-11-12,Acordo,1844.28,Involuntária,50,Mais de 2 anos
+C0394,M,Tecnologia,Analista de Sistemas,Analista,Petrolina,2019-01-30,2024-07-12,Pedido de demissão,5848.04,Voluntária,66,Mais de 2 anos
+C0395,M,Lojas,Operador de Loja,Operacional,Recife,2019-03-09,,,2087.89,,,
+C0396,M,Lojas,Operador de Loja,Operacional,Caruaru,2023-08-31,2025-04-17,Pedido de demissão,1890.78,Voluntária,20,1 a 2 anos
+C0397,F,Lojas,Operador de Loja,Operacional,Recife,2017-12-15,2025-11-02,Dispensa sem justa causa,2160.64,Involuntária,95,Mais de 2 anos
+C0398,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-01-26,2024-08-22,Acordo,1754.51,Involuntária,91,Mais de 2 anos
+C0399,M,Lojas,Operador de Loja,Operacional,Petrolina,2023-01-29,2025-08-24,Dispensa sem justa causa,2035.85,Involuntária,31,Mais de 2 anos
+C0400,F,RH,Analista de RH,Analista,Recife,2022-08-18,,,5128.57,,,
+C0401,F,Lojas,Líder de Loja,Liderança,Caruaru,2022-07-12,,,4286.26,,,
+C0402,F,Lojas,Operador de Loja,Operacional,Recife,2017-02-01,2024-06-25,Dispensa sem justa causa,1899.35,Involuntária,88,Mais de 2 anos
+C0403,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-07-15,,,1841.51,,,
+C0404,M,Logística,Auxiliar de Logística,Operacional,Recife,2020-08-30,,,1957.48,,,
+C0405,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2020-07-06,2025-04-22,Dispensa sem justa causa,1829.55,Involuntária,57,Mais de 2 anos
+C0406,F,Lojas,Operador de Loja,Operacional,Caruaru,2017-04-09,2024-04-15,Pedido de demissão,1845.18,Voluntária,84,Mais de 2 anos
+C0407,M,Comercial,Assistente Comercial,Operacional,Recife,2019-03-23,2025-05-01,Pedido de demissão,2641.74,Voluntária,74,Mais de 2 anos
+C0408,M,Lojas,Líder de Loja,Liderança,Caruaru,2017-12-11,2025-06-09,Pedido de demissão,4009.71,Voluntária,90,Mais de 2 anos
+C0409,M,Lojas,Operador de Loja,Operacional,Recife,2023-09-28,,,1980.9,,,
+C0410,M,RH,Analista de RH,Analista,Caruaru,2018-09-23,2025-07-08,Pedido de demissão,5393.3,Voluntária,82,Mais de 2 anos
+C0411,M,Lojas,Operador de Loja,Operacional,Recife,2020-01-28,2024-05-21,Pedido de demissão,1861.76,Voluntária,52,Mais de 2 anos
+C0412,F,Tecnologia,Analista de Sistemas,Analista,Recife,2022-07-05,2024-11-10,Dispensa sem justa causa,5786.04,Involuntária,28,Mais de 2 anos
+C0413,M,Logística,Auxiliar de Logística,Operacional,Recife,2017-06-15,2025-02-05,Dispensa sem justa causa,1856.66,Involuntária,92,Mais de 2 anos
+C0414,M,Lojas,Operador de Loja,Operacional,Recife,2023-02-03,2024-05-02,Dispensa sem justa causa,1948.9,Involuntária,15,1 a 2 anos
+C0415,F,Lojas,Líder de Loja,Liderança,Recife,2018-01-21,2025-07-16,Dispensa sem justa causa,4478.14,Involuntária,90,Mais de 2 anos
+C0416,M,Lojas,Operador de Loja,Operacional,Caruaru,2023-02-27,2024-01-26,Pedido de demissão,1789.48,Voluntária,11,6 a 12 meses
+C0417,F,Comercial,Assistente Comercial,Operacional,Recife,2022-09-04,,,3543.82,,,
+C0418,F,Logística,Analista de Logística,Analista,Recife,2020-04-16,2024-09-19,Dispensa sem justa causa,4420.61,Involuntária,53,Mais de 2 anos
+C0419,F,Lojas,Operador de Loja,Operacional,Caruaru,2022-07-18,2025-09-01,Pedido de demissão,1772.25,Voluntária,38,Mais de 2 anos
+C0420,M,Lojas,Líder de Loja,Liderança,Caruaru,2019-12-31,2024-07-13,Pedido de demissão,3698.7,Voluntária,55,Mais de 2 anos
+C0421,M,Lojas,Operador de Loja,Operacional,Recife,2018-05-23,,,2091.2,,,
+C0422,M,Lojas,Operador de Loja,Operacional,Recife,2020-12-28,,,1855.89,,,
+C0423,M,Comercial,Analista Comercial,Analista,Petrolina,2021-04-08,2025-12-09,Pedido de demissão,4563.15,Voluntária,56,Mais de 2 anos
+C0424,M,Lojas,Operador de Loja,Operacional,Caruaru,2021-03-17,2024-02-12,Pedido de demissão,1924.17,Voluntária,35,Mais de 2 anos
+C0425,M,Lojas,Operador de Loja,Operacional,Recife,2023-11-25,,,2105.27,,,
+C0426,F,Lojas,Operador de Loja,Operacional,Caruaru,2020-08-21,2024-06-09,Dispensa sem justa causa,1937.36,Involuntária,46,Mais de 2 anos
+C0427,M,Lojas,Operador de Loja,Operacional,Recife,2022-11-06,,,1971.5,,,
+C0428,M,Tecnologia,Coordenador de TI,Gestão,Recife,2018-08-06,,,13291.87,,,
+C0429,F,Lojas,Líder de Loja,Liderança,Caruaru,2019-04-22,,,3900.0,,,
+C0430,M,Logística,Analista de Logística,Analista,Caruaru,2021-03-21,,,4323.61,,,
+C0431,F,Comercial,Assistente Comercial,Operacional,Recife,2024-01-06,,,2186.98,,,
+C0432,F,RH,Assistente de RH,Operacional,Recife,2024-01-27,,,2723.72,,,
+C0433,F,Lojas,Operador de Loja,Operacional,Recife,2024-01-18,2024-02-27,Dispensa sem justa causa,2000.05,Involuntária,1,Até 3 meses
+C0434,F,Lojas,Operador de Loja,Operacional,Recife,2024-01-23,2024-08-07,Pedido de demissão,1964.53,Voluntária,7,6 a 12 meses
+C0435,F,Lojas,Operador de Loja,Operacional,Recife,2024-01-15,,,2003.77,,,
+C0436,M,Tecnologia,Desenvolvedor,Analista,Recife,2024-01-18,,,7755.25,,,
+C0437,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-01-13,,,1930.97,,,
+C0438,F,Comercial,Analista Comercial,Analista,Recife,2024-01-11,,,4976.3,,,
+C0439,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-01-05,,,2021.55,,,
+C0440,F,Comercial,Assistente Comercial,Operacional,Recife,2024-01-05,,,2569.17,,,
+C0441,M,Comercial,Assistente Comercial,Operacional,Petrolina,2024-01-05,,,2537.09,,,
+C0442,F,Lojas,Operador de Loja,Operacional,Recife,2024-02-24,2025-07-14,Dispensa sem justa causa,1876.82,Involuntária,17,1 a 2 anos
+C0443,F,Lojas,Operador de Loja,Operacional,Recife,2024-02-03,2024-09-01,Pedido de demissão,2015.56,Voluntária,7,6 a 12 meses
+C0444,M,Tecnologia,Analista de Sistemas,Analista,Petrolina,2024-02-16,,,6331.98,,,
+C0445,M,Lojas,Líder de Loja,Liderança,Petrolina,2024-02-02,2024-03-17,Pedido de demissão,3756.78,Voluntária,1,Até 3 meses
+C0446,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2024-02-24,,,2045.74,,,
+C0447,F,Lojas,Operador de Loja,Operacional,Recife,2024-02-10,,,1966.59,,,
+C0448,F,Lojas,Operador de Loja,Operacional,Recife,2024-02-02,2024-10-22,Dispensa sem justa causa,1910.69,Involuntária,8,6 a 12 meses
+C0449,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-02-08,,,2208.6,,,
+C0450,F,Lojas,Gerente de Loja,Gestão,Recife,2024-02-13,,,8704.31,,,
+C0451,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-02-08,,,2202.7,,,
+C0452,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-02-19,,,2316.02,,,
+C0453,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-02-27,,,2129.68,,,
+C0454,F,Lojas,Operador de Loja,Operacional,Petrolina,2024-02-04,2024-07-05,Pedido de demissão,2094.24,Voluntária,5,3 a 6 meses
+C0455,F,Comercial,Analista Comercial,Analista,Recife,2024-02-25,,,4262.92,,,
+C0456,M,Tecnologia,Analista de Sistemas,Analista,Recife,2024-02-08,,,6178.11,,,
+C0457,M,Lojas,Operador de Loja,Operacional,Recife,2024-02-03,2025-11-24,Pedido de demissão,2399.51,Voluntária,21,1 a 2 anos
+C0458,F,Comercial,Analista Comercial,Analista,Recife,2024-02-13,,,4863.21,,,
+C0459,F,Lojas,Operador de Loja,Operacional,Recife,2024-02-19,,,2104.07,,,
+C0460,M,Financeiro,Assistente Financeiro,Operacional,Recife,2024-02-04,,,2880.2,,,
+C0461,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-03-26,2025-06-17,Pedido de demissão,2035.41,Voluntária,15,1 a 2 anos
+C0462,F,Comercial,Assistente Comercial,Operacional,Recife,2024-03-15,,,2603.07,,,
+C0463,M,Lojas,Operador de Loja,Operacional,Recife,2024-03-21,,,2054.38,,,
+C0464,M,Logística,Analista de Logística,Analista,Recife,2024-03-21,,,4583.53,,,
+C0465,M,Lojas,Líder de Loja,Liderança,Petrolina,2024-03-27,2025-10-26,Pedido de demissão,4327.05,Voluntária,19,1 a 2 anos
+C0466,F,Lojas,Operador de Loja,Operacional,Recife,2024-03-09,,,1946.26,,,
+C0467,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-03-24,,,2199.62,,,
+C0468,M,Lojas,Operador de Loja,Operacional,Recife,2024-03-27,,,2013.16,,,
+C0469,M,Logística,Analista de Logística,Analista,Caruaru,2024-03-20,,,4153.36,,,
+C0470,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-03-02,2024-09-20,Pedido de demissão,1864.26,Voluntária,6,6 a 12 meses
+C0471,M,Tecnologia,Desenvolvedor,Analista,Recife,2024-03-13,2025-09-05,Dispensa sem justa causa,6367.7,Involuntária,18,1 a 2 anos
+C0472,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2024-03-24,,,2160.73,,,
+C0473,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2024-03-18,2025-09-05,Dispensa sem justa causa,1923.4,Involuntária,18,1 a 2 anos
+C0474,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-03-23,,,1877.15,,,
+C0475,M,RH,Assistente de RH,Operacional,Recife,2024-03-26,,,2473.19,,,
+C0476,F,Financeiro,Assistente Financeiro,Operacional,Recife,2024-04-09,,,2968.78,,,
+C0477,M,Lojas,Operador de Loja,Operacional,Recife,2024-04-07,2025-03-22,Pedido de demissão,1966.25,Voluntária,11,6 a 12 meses
+C0478,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-04-23,,,2040.77,,,
+C0479,M,Lojas,Operador de Loja,Operacional,Recife,2024-04-19,,,1903.32,,,
+C0480,M,Comercial,Assistente Comercial,Operacional,Recife,2024-04-03,,,2842.12,,,
+C0481,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2024-04-05,2025-11-10,Dispensa sem justa causa,2024.63,Involuntária,19,1 a 2 anos
+C0482,M,Comercial,Assistente Comercial,Operacional,Caruaru,2024-04-19,2024-11-27,Pedido de demissão,2427.64,Voluntária,7,6 a 12 meses
+C0483,F,Comercial,Assistente Comercial,Operacional,Recife,2024-04-23,2024-07-09,Dispensa sem justa causa,2167.07,Involuntária,3,3 a 6 meses
+C0484,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2024-04-09,,,1849.21,,,
+C0485,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-04-20,,,2003.02,,,
+C0486,F,Lojas,Gerente de Loja,Gestão,Recife,2024-04-15,2024-10-13,Dispensa sem justa causa,8219.18,Involuntária,6,6 a 12 meses
+C0487,M,Tecnologia,Desenvolvedor,Analista,Recife,2024-04-24,2025-04-09,Pedido de demissão,5688.63,Voluntária,12,1 a 2 anos
+C0488,M,Comercial,Assistente Comercial,Operacional,Caruaru,2024-04-13,,,2654.28,,,
+C0489,M,Tecnologia,Coordenador de TI,Gestão,Recife,2024-04-23,,,15139.07,,,
+C0490,F,Logística,Analista de Logística,Analista,Recife,2024-04-20,,,4298.54,,,
+C0491,M,Lojas,Operador de Loja,Operacional,Recife,2024-05-01,2025-12-23,Pedido de demissão,1812.32,Voluntária,19,1 a 2 anos
+C0492,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2024-05-19,,,2165.06,,,
+C0493,F,Lojas,Operador de Loja,Operacional,Recife,2024-05-26,2024-10-02,Pedido de demissão,1993.51,Voluntária,5,3 a 6 meses
+C0494,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-05-10,2024-11-18,Dispensa sem justa causa,1763.19,Involuntária,6,6 a 12 meses
+C0495,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2024-05-06,,,6801.84,,,
+C0496,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-05-21,,,2118.52,,,
+C0497,F,Lojas,Gerente de Loja,Gestão,Recife,2024-05-09,,,7573.32,,,
+C0498,F,Lojas,Operador de Loja,Operacional,Recife,2024-05-05,2024-11-01,Pedido de demissão,1799.18,Voluntária,6,6 a 12 meses
+C0499,F,Lojas,Gerente de Loja,Gestão,Caruaru,2024-05-18,,,8566.23,,,
+C0500,F,Lojas,Operador de Loja,Operacional,Recife,2024-05-13,,,1745.91,,,
+C0501,M,Lojas,Operador de Loja,Operacional,Recife,2024-05-03,2025-08-19,Dispensa sem justa causa,2182.22,Involuntária,15,1 a 2 anos
+C0502,M,Lojas,Operador de Loja,Operacional,Recife,2024-05-03,2025-01-07,Dispensa sem justa causa,2225.44,Involuntária,8,6 a 12 meses
+C0503,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-05-14,,,1889.83,,,
+C0504,M,Lojas,Líder de Loja,Liderança,Recife,2024-05-19,,,4035.64,,,
+C0505,M,Lojas,Operador de Loja,Operacional,Recife,2024-05-13,2024-06-20,Pedido de demissão,2044.26,Voluntária,1,Até 3 meses
+C0506,F,RH,Assistente de RH,Operacional,Recife,2024-05-16,,,2613.95,,,
+C0507,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-05-04,2024-07-24,Acordo,2642.55,Involuntária,2,Até 3 meses
+C0508,M,Logística,Coordenador de Logística,Gestão,Recife,2024-05-18,,,9147.37,,,
+C0509,M,Lojas,Líder de Loja,Liderança,Petrolina,2024-05-07,2024-07-20,Pedido de demissão,3600.74,Voluntária,2,Até 3 meses
+C0510,M,Lojas,Operador de Loja,Operacional,Recife,2024-05-07,2025-08-14,Pedido de demissão,2069.21,Voluntária,15,1 a 2 anos
+C0511,M,RH,Assistente de RH,Operacional,Recife,2024-06-23,,,2571.78,,,
+C0512,M,Logística,Analista de Logística,Analista,Caruaru,2024-06-09,,,3895.58,,,
+C0513,M,Lojas,Operador de Loja,Operacional,Recife,2024-06-25,2025-12-13,Pedido de demissão,1761.03,Voluntária,18,1 a 2 anos
+C0514,F,Lojas,Operador de Loja,Operacional,Petrolina,2024-06-21,2025-01-23,Pedido de demissão,1870.2,Voluntária,7,6 a 12 meses
+C0515,F,Logística,Analista de Logística,Analista,Recife,2024-06-01,,,4263.72,,,
+C0516,F,Lojas,Líder de Loja,Liderança,Recife,2024-06-11,2025-01-07,Pedido de demissão,3571.69,Voluntária,7,6 a 12 meses
+C0517,M,Lojas,Operador de Loja,Operacional,Recife,2024-06-17,2024-08-15,Acordo,1689.79,Involuntária,2,Até 3 meses
+C0518,F,Lojas,Operador de Loja,Operacional,Recife,2024-06-05,,,1769.12,,,
+C0519,F,Lojas,Operador de Loja,Operacional,Recife,2024-06-03,2025-09-21,Dispensa sem justa causa,1821.42,Involuntária,15,1 a 2 anos
+C0520,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-06-27,,,1907.41,,,
+C0521,M,Lojas,Operador de Loja,Operacional,Recife,2024-06-16,2025-12-02,Pedido de demissão,1774.34,Voluntária,18,1 a 2 anos
+C0522,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-06-20,,,2124.93,,,
+C0523,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-06-22,,,2283.12,,,
+C0524,M,Lojas,Operador de Loja,Operacional,Recife,2024-06-18,2025-02-22,Pedido de demissão,2013.38,Voluntária,8,6 a 12 meses
+C0525,F,Tecnologia,Analista de Sistemas,Analista,Recife,2024-06-23,2025-07-09,Dispensa sem justa causa,5968.87,Involuntária,13,1 a 2 anos
+C0526,M,Lojas,Líder de Loja,Liderança,Recife,2024-06-10,,,4347.07,,,
+C0527,F,Lojas,Operador de Loja,Operacional,Recife,2024-06-04,,,1846.76,,,
+C0528,M,Lojas,Líder de Loja,Liderança,Caruaru,2024-07-01,2025-07-13,Pedido de demissão,3670.66,Voluntária,12,1 a 2 anos
+C0529,F,Comercial,Analista Comercial,Analista,Caruaru,2024-07-17,2025-10-06,Pedido de demissão,5130.06,Voluntária,15,1 a 2 anos
+C0530,M,Tecnologia,Analista de Sistemas,Analista,Recife,2024-07-02,,,7102.78,,,
+C0531,M,RH,Analista de RH,Analista,Petrolina,2024-07-08,,,5226.73,,,
+C0532,F,Comercial,Analista Comercial,Analista,Petrolina,2024-07-02,2025-05-16,Pedido de demissão,4920.47,Voluntária,10,6 a 12 meses
+C0533,M,Logística,Coordenador de Logística,Gestão,Caruaru,2024-07-16,,,8591.53,,,
+C0534,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2024-07-09,,,2005.63,,,
+C0535,M,Lojas,Líder de Loja,Liderança,Recife,2024-07-23,2024-10-21,Dispensa sem justa causa,3463.57,Involuntária,3,3 a 6 meses
+C0536,F,Lojas,Operador de Loja,Operacional,Recife,2024-07-04,,,2252.63,,,
+C0537,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-07-21,2025-08-26,Pedido de demissão,1921.83,Voluntária,13,1 a 2 anos
+C0538,M,Lojas,Operador de Loja,Operacional,Recife,2024-07-13,,,2147.94,,,
+C0539,M,Comercial,Assistente Comercial,Operacional,Caruaru,2024-07-13,,,2942.46,,,
+C0540,M,Tecnologia,Coordenador de TI,Gestão,Recife,2024-07-01,,,12800.73,,,
+C0541,F,Lojas,Operador de Loja,Operacional,Recife,2024-07-04,2025-03-27,Pedido de demissão,1922.48,Voluntária,8,6 a 12 meses
+C0542,F,Lojas,Operador de Loja,Operacional,Recife,2024-07-13,,,2148.03,,,
+C0543,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-07-02,2025-11-15,Pedido de demissão,1978.35,Voluntária,16,1 a 2 anos
+C0544,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-07-24,2025-03-08,Dispensa sem justa causa,1997.07,Involuntária,8,6 a 12 meses
+C0545,F,Comercial,Analista Comercial,Analista,Recife,2024-08-11,,,4791.38,,,
+C0546,F,Lojas,Operador de Loja,Operacional,Recife,2024-08-07,2025-08-23,Dispensa sem justa causa,1910.5,Involuntária,12,1 a 2 anos
+C0547,M,RH,Coordenador de RH,Gestão,Caruaru,2024-08-25,,,10070.43,,,
+C0548,F,Tecnologia,Coordenador de TI,Gestão,Recife,2024-08-06,,,13850.15,,,
+C0549,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-08-11,,,2051.5,,,
+C0550,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2024-08-11,2025-01-27,Dispensa sem justa causa,6798.26,Involuntária,5,3 a 6 meses
+C0551,M,Lojas,Operador de Loja,Operacional,Petrolina,2024-08-21,,,2001.05,,,
+C0552,F,Lojas,Líder de Loja,Liderança,Recife,2024-08-27,2025-01-05,Acordo,4394.34,Involuntária,5,3 a 6 meses
+C0553,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-08-20,,,2030.88,,,
+C0554,M,Tecnologia,Analista de Sistemas,Analista,Caruaru,2024-08-14,2025-08-06,Dispensa sem justa causa,9561.71,Involuntária,12,1 a 2 anos
+C0555,F,Lojas,Operador de Loja,Operacional,Recife,2024-08-26,2025-10-18,Dispensa sem justa causa,2214.6,Involuntária,14,1 a 2 anos
+C0556,M,Comercial,Analista Comercial,Analista,Petrolina,2024-08-11,,,5560.41,,,
+C0557,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2024-08-27,,,2029.83,,,
+C0558,M,Lojas,Operador de Loja,Operacional,Recife,2024-08-24,2024-12-26,Pedido de demissão,2022.1,Voluntária,4,3 a 6 meses
+C0559,F,Comercial,Gerente Comercial,Gestão,Recife,2024-08-06,2025-06-06,Dispensa sem justa causa,12827.94,Involuntária,10,6 a 12 meses
+C0560,F,Lojas,Operador de Loja,Operacional,Petrolina,2024-08-16,2024-11-01,Acordo,2279.4,Involuntária,3,3 a 6 meses
+C0561,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2024-09-18,,,7732.25,,,
+C0562,M,Lojas,Gerente de Loja,Gestão,Recife,2024-09-26,2025-03-13,Pedido de demissão,7580.81,Voluntária,6,6 a 12 meses
+C0563,M,Lojas,Operador de Loja,Operacional,Recife,2024-09-05,,,1820.15,,,
+C0564,F,Tecnologia,Desenvolvedor,Analista,Petrolina,2024-09-22,2025-01-25,Pedido de demissão,6708.83,Voluntária,4,3 a 6 meses
+C0565,F,Logística,Analista de Logística,Analista,Recife,2024-09-15,,,4497.84,,,
+C0566,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-09-17,2024-12-03,Dispensa sem justa causa,1940.81,Involuntária,3,3 a 6 meses
+C0567,M,Lojas,Operador de Loja,Operacional,Recife,2024-09-24,,,2060.19,,,
+C0568,M,Lojas,Operador de Loja,Operacional,Recife,2024-09-14,,,1836.59,,,
+C0569,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-09-17,,,1974.71,,,
+C0570,M,Lojas,Gerente de Loja,Gestão,Recife,2024-09-04,2024-11-12,Acordo,7748.41,Involuntária,2,Até 3 meses
+C0571,M,Lojas,Gerente de Loja,Gestão,Petrolina,2024-09-10,,,7773.74,,,
+C0572,F,RH,Assistente de RH,Operacional,Caruaru,2024-09-14,,,2997.72,,,
+C0573,F,Comercial,Assistente Comercial,Operacional,Petrolina,2024-09-21,,,2293.16,,,
+C0574,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2024-09-26,,,6448.16,,,
+C0575,M,Lojas,Líder de Loja,Liderança,Petrolina,2024-09-26,,,3678.61,,,
+C0576,M,Tecnologia,Desenvolvedor,Analista,Recife,2024-10-21,,,7298.91,,,
+C0577,M,Lojas,Líder de Loja,Liderança,Recife,2024-10-05,,,3751.18,,,
+C0578,M,Lojas,Operador de Loja,Operacional,Recife,2024-10-11,2024-12-07,Dispensa sem justa causa,1776.59,Involuntária,2,Até 3 meses
+C0579,M,Lojas,Operador de Loja,Operacional,Petrolina,2024-10-01,2025-02-25,Fim de contrato,2056.05,Fim de contrato,4,3 a 6 meses
+C0580,F,Lojas,Operador de Loja,Operacional,Recife,2024-10-06,,,1943.77,,,
+C0581,F,Lojas,Líder de Loja,Liderança,Petrolina,2024-10-22,2025-01-24,Dispensa sem justa causa,3697.5,Involuntária,3,3 a 6 meses
+C0582,M,Logística,Coordenador de Logística,Gestão,Petrolina,2024-10-15,2025-09-03,Dispensa sem justa causa,9070.06,Involuntária,11,6 a 12 meses
+C0583,F,Lojas,Líder de Loja,Liderança,Recife,2024-10-21,2024-11-11,Pedido de demissão,4134.84,Voluntária,1,Até 3 meses
+C0584,M,Lojas,Operador de Loja,Operacional,Recife,2024-10-17,2025-02-13,Dispensa sem justa causa,1731.95,Involuntária,4,3 a 6 meses
+C0585,M,RH,Assistente de RH,Operacional,Recife,2024-10-24,,,3012.1,,,
+C0586,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-01,,,1877.12,,,
+C0587,F,Lojas,Operador de Loja,Operacional,Recife,2024-10-05,2024-11-23,Pedido de demissão,1779.24,Voluntária,1,Até 3 meses
+C0588,M,Lojas,Líder de Loja,Liderança,Recife,2024-10-01,,,3657.29,,,
+C0589,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-07,2025-02-04,Fim de contrato,2191.98,Fim de contrato,4,3 a 6 meses
+C0590,F,Lojas,Operador de Loja,Operacional,Recife,2024-10-20,2025-02-03,Fim de contrato,2093.83,Fim de contrato,4,3 a 6 meses
+C0591,F,Lojas,Operador de Loja,Operacional,Recife,2024-10-02,2025-02-05,Fim de contrato,2009.03,Fim de contrato,4,3 a 6 meses
+C0592,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-01,2025-02-05,Fim de contrato,1791.51,Fim de contrato,4,3 a 6 meses
+C0593,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-18,2025-02-25,Fim de contrato,1854.8,Fim de contrato,4,3 a 6 meses
+C0594,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-04,2025-02-27,Fim de contrato,2019.09,Fim de contrato,4,3 a 6 meses
+C0595,F,Lojas,Operador de Loja,Operacional,Petrolina,2024-10-10,2025-02-19,Fim de contrato,1884.98,Fim de contrato,4,3 a 6 meses
+C0596,M,Lojas,Operador de Loja,Operacional,Recife,2024-10-24,2025-06-22,Pedido de demissão,2205.09,Voluntária,8,6 a 12 meses
+C0597,F,Lojas,Operador de Loja,Operacional,Recife,2024-10-05,2025-02-18,Fim de contrato,2071.96,Fim de contrato,4,3 a 6 meses
+C0598,M,Lojas,Operador de Loja,Operacional,Recife,2024-10-15,,,1803.8,,,
+C0599,F,Lojas,Operador de Loja,Operacional,Petrolina,2024-10-05,2025-12-01,Pedido de demissão,2007.95,Voluntária,14,1 a 2 anos
+C0600,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-12,2025-06-16,Pedido de demissão,1798.47,Voluntária,8,6 a 12 meses
+C0601,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-10-27,2025-02-01,Fim de contrato,2130.73,Fim de contrato,4,3 a 6 meses
+C0602,M,Lojas,Operador de Loja,Operacional,Petrolina,2024-10-22,2025-09-15,Pedido de demissão,2006.77,Voluntária,11,6 a 12 meses
+C0603,F,Lojas,Operador de Loja,Operacional,Recife,2024-10-21,2025-02-27,Fim de contrato,2064.23,Fim de contrato,4,3 a 6 meses
+C0604,M,Lojas,Operador de Loja,Operacional,Petrolina,2024-11-22,,,1957.57,,,
+C0605,F,Comercial,Assistente Comercial,Operacional,Caruaru,2024-11-27,,,2638.94,,,
+C0606,F,Tecnologia,Analista de Sistemas,Analista,Petrolina,2024-11-24,,,5811.68,,,
+C0607,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2024-11-19,,,6168.14,,,
+C0608,M,Logística,Coordenador de Logística,Gestão,Recife,2024-11-22,,,8482.19,,,
+C0609,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-27,,,1909.11,,,
+C0610,F,Lojas,Líder de Loja,Liderança,Caruaru,2024-11-02,2025-02-14,Pedido de demissão,3954.22,Voluntária,3,3 a 6 meses
+C0611,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-11-21,2025-02-21,Fim de contrato,1917.96,Fim de contrato,3,3 a 6 meses
+C0612,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-12,2025-02-16,Fim de contrato,2051.14,Fim de contrato,3,3 a 6 meses
+C0613,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-27,2025-02-04,Fim de contrato,2217.76,Fim de contrato,3,3 a 6 meses
+C0614,M,Tecnologia,Desenvolvedor,Analista,Petrolina,2024-11-22,,,6540.73,,,
+C0615,F,Financeiro,Controller,Gestão,Recife,2024-11-07,,,13439.33,,,
+C0616,M,Comercial,Analista Comercial,Analista,Caruaru,2024-11-22,,,4723.2,,,
+C0617,F,Logística,Coordenador de Logística,Gestão,Caruaru,2024-11-08,,,8594.01,,,
+C0618,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-07,2025-02-18,Fim de contrato,1719.52,Fim de contrato,3,3 a 6 meses
+C0619,F,Comercial,Analista Comercial,Analista,Recife,2024-11-15,,,5105.76,,,
+C0620,M,Logística,Auxiliar de Logística,Operacional,Recife,2024-11-08,,,2014.62,,,
+C0621,M,Financeiro,Assistente Financeiro,Operacional,Caruaru,2024-11-12,,,3022.52,,,
+C0622,F,Lojas,Gerente de Loja,Gestão,Recife,2024-11-03,2025-08-10,Dispensa sem justa causa,8219.87,Involuntária,9,6 a 12 meses
+C0623,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2024-11-22,,,1911.98,,,
+C0624,F,Tecnologia,Desenvolvedor,Analista,Recife,2024-11-06,,,8262.06,,,
+C0625,F,Comercial,Analista Comercial,Analista,Recife,2024-11-16,,,4189.94,,,
+C0626,M,Lojas,Gerente de Loja,Gestão,Caruaru,2024-11-26,,,7656.88,,,
+C0627,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-12,,,2003.78,,,
+C0628,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-11-23,,,2071.52,,,
+C0629,M,Lojas,Operador de Loja,Operacional,Recife,2024-11-25,2025-02-19,Fim de contrato,1893.36,Fim de contrato,3,3 a 6 meses
+C0630,M,Lojas,Operador de Loja,Operacional,Recife,2024-11-21,,,1953.51,,,
+C0631,M,Lojas,Operador de Loja,Operacional,Recife,2024-11-15,2025-12-25,Pedido de demissão,1985.38,Voluntária,13,1 a 2 anos
+C0632,M,Lojas,Operador de Loja,Operacional,Recife,2024-11-19,,,2090.91,,,
+C0633,M,Lojas,Operador de Loja,Operacional,Recife,2024-11-04,2025-02-12,Fim de contrato,2415.33,Fim de contrato,3,3 a 6 meses
+C0634,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-06,,,2078.92,,,
+C0635,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-18,,,1882.5,,,
+C0636,M,Lojas,Operador de Loja,Operacional,Petrolina,2024-11-06,2025-02-15,Fim de contrato,1950.34,Fim de contrato,3,3 a 6 meses
+C0637,M,Lojas,Operador de Loja,Operacional,Caruaru,2024-11-06,,,2181.36,,,
+C0638,F,Lojas,Operador de Loja,Operacional,Recife,2024-11-07,2025-02-05,Fim de contrato,1765.13,Fim de contrato,3,3 a 6 meses
+C0639,M,Lojas,Operador de Loja,Operacional,Recife,2024-11-19,2025-02-17,Fim de contrato,1793.94,Fim de contrato,3,3 a 6 meses
+C0640,M,Lojas,Operador de Loja,Operacional,Petrolina,2024-11-25,,,1727.93,,,
+C0641,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-11-03,2025-02-20,Fim de contrato,2106.66,Fim de contrato,3,3 a 6 meses
+C0642,F,RH,Coordenador de RH,Gestão,Recife,2024-12-15,,,9461.42,,,
+C0643,M,Lojas,Operador de Loja,Operacional,Recife,2024-12-20,,,1798.18,,,
+C0644,M,Lojas,Líder de Loja,Liderança,Recife,2024-12-23,,,3566.62,,,
+C0645,M,Financeiro,Controller,Gestão,Recife,2024-12-16,2025-08-04,Dispensa sem justa causa,15019.03,Involuntária,8,6 a 12 meses
+C0646,F,Lojas,Líder de Loja,Liderança,Recife,2024-12-23,2025-11-03,Pedido de demissão,3949.04,Voluntária,11,6 a 12 meses
+C0647,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2024-12-26,,,2163.81,,,
+C0648,F,Lojas,Operador de Loja,Operacional,Caruaru,2024-12-07,2025-02-05,Pedido de demissão,1734.36,Voluntária,2,Até 3 meses
+C0649,M,Financeiro,Controller,Gestão,Recife,2024-12-02,2025-08-14,Dispensa sem justa causa,13650.71,Involuntária,8,6 a 12 meses
+C0650,M,Tecnologia,Analista de Sistemas,Analista,Recife,2024-12-02,2025-03-27,Pedido de demissão,6442.15,Voluntária,3,3 a 6 meses
+C0651,M,Comercial,Analista Comercial,Analista,Recife,2024-12-02,,,4606.4,,,
+C0652,F,Logística,Auxiliar de Logística,Operacional,Recife,2024-12-08,,,2307.92,,,
+C0653,F,Lojas,Operador de Loja,Operacional,Recife,2025-01-25,,,2073.25,,,
+C0654,F,Logística,Auxiliar de Logística,Operacional,Recife,2025-01-27,,,2390.85,,,
+C0655,M,Comercial,Assistente Comercial,Operacional,Recife,2025-01-06,,,2336.73,,,
+C0656,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-01-25,2025-06-14,Pedido de demissão,1675.58,Voluntária,5,3 a 6 meses
+C0657,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-01-05,,,1944.79,,,
+C0658,M,RH,Analista de RH,Analista,Caruaru,2025-01-05,,,5423.8,,,
+C0659,F,Lojas,Operador de Loja,Operacional,Recife,2025-01-04,,,1998.23,,,
+C0660,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-01-26,,,1866.7,,,
+C0661,F,Lojas,Líder de Loja,Liderança,Petrolina,2025-01-24,,,3669.34,,,
+C0662,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-01-09,,,1882.12,,,
+C0663,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-01-05,,,1684.04,,,
+C0664,F,Tecnologia,Analista de Sistemas,Analista,Recife,2025-01-10,,,6420.7,,,
+C0665,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-01-06,,,2808.24,,,
+C0666,M,Logística,Analista de Logística,Analista,Caruaru,2025-01-22,,,4537.2,,,
+C0667,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-01-03,2025-06-15,Dispensa sem justa causa,1892.47,Involuntária,5,3 a 6 meses
+C0668,M,Comercial,Assistente Comercial,Operacional,Recife,2025-01-05,,,2493.9,,,
+C0669,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-02-18,,,1813.49,,,
+C0670,F,Tecnologia,Desenvolvedor,Analista,Recife,2025-02-23,,,8032.87,,,
+C0671,F,Lojas,Operador de Loja,Operacional,Recife,2025-02-05,,,1935.83,,,
+C0672,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-02-10,,,1763.67,,,
+C0673,F,Lojas,Operador de Loja,Operacional,Recife,2025-02-19,,,1984.02,,,
+C0674,M,Lojas,Operador de Loja,Operacional,Recife,2025-02-11,,,1920.16,,,
+C0675,F,Logística,Analista de Logística,Analista,Recife,2025-02-12,,,4279.19,,,
+C0676,M,Tecnologia,Desenvolvedor,Analista,Caruaru,2025-02-27,,,6864.25,,,
+C0677,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-02-22,,,2194.72,,,
+C0678,F,Logística,Auxiliar de Logística,Operacional,Recife,2025-02-21,,,1846.51,,,
+C0679,F,Lojas,Gerente de Loja,Gestão,Recife,2025-02-08,,,7688.96,,,
+C0680,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2025-02-24,2025-08-20,Pedido de demissão,1954.23,Voluntária,6,6 a 12 meses
+C0681,M,Logística,Analista de Logística,Analista,Recife,2025-02-27,,,4281.22,,,
+C0682,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-02-24,,,1718.33,,,
+C0683,F,Lojas,Operador de Loja,Operacional,Recife,2025-02-25,2025-05-10,Pedido de demissão,1826.09,Voluntária,3,3 a 6 meses
+C0684,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2025-02-25,,,6050.97,,,
+C0685,F,Comercial,Assistente Comercial,Operacional,Recife,2025-03-21,,,2407.3,,,
+C0686,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-03-14,,,1756.54,,,
+C0687,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-03-18,,,1867.64,,,
+C0688,F,Comercial,Assistente Comercial,Operacional,Caruaru,2025-03-02,2025-05-12,Pedido de demissão,2430.16,Voluntária,2,Até 3 meses
+C0689,F,Lojas,Operador de Loja,Operacional,Recife,2025-03-08,2025-09-05,Dispensa sem justa causa,1788.89,Involuntária,6,6 a 12 meses
+C0690,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-03-15,2025-11-25,Acordo,1913.86,Involuntária,8,6 a 12 meses
+C0691,M,Lojas,Líder de Loja,Liderança,Recife,2025-03-04,,,3687.69,,,
+C0692,F,Lojas,Operador de Loja,Operacional,Recife,2025-03-17,2025-04-18,Pedido de demissão,1722.47,Voluntária,1,Até 3 meses
+C0693,M,RH,Analista de RH,Analista,Petrolina,2025-03-02,,,5474.47,,,
+C0694,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-03-05,,,1996.43,,,
+C0695,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-03-01,,,1762.52,,,
+C0696,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-03-09,2025-10-10,Acordo,2063.04,Involuntária,7,6 a 12 meses
+C0697,F,Lojas,Operador de Loja,Operacional,Recife,2025-03-24,,,2125.34,,,
+C0698,F,Lojas,Operador de Loja,Operacional,Recife,2025-03-05,,,1683.83,,,
+C0699,F,Financeiro,Analista Financeiro,Analista,Petrolina,2025-03-06,,,7572.25,,,
+C0700,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-04-04,2025-07-14,Pedido de demissão,1987.51,Voluntária,3,3 a 6 meses
+C0701,F,Tecnologia,Desenvolvedor,Analista,Caruaru,2025-04-02,2025-05-10,Pedido de demissão,6568.34,Voluntária,1,Até 3 meses
+C0702,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-04-08,,,1943.98,,,
+C0703,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-04-18,,,2000.05,,,
+C0704,M,Lojas,Operador de Loja,Operacional,Recife,2025-04-03,2025-06-26,Dispensa sem justa causa,1813.64,Involuntária,2,Até 3 meses
+C0705,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-04-07,,,1789.51,,,
+C0706,M,Comercial,Analista Comercial,Analista,Petrolina,2025-04-17,,,5079.83,,,
+C0707,F,Lojas,Operador de Loja,Operacional,Recife,2025-04-15,,,1866.09,,,
+C0708,M,Lojas,Gerente de Loja,Gestão,Recife,2025-04-05,2025-05-02,Pedido de demissão,8423.63,Voluntária,1,Até 3 meses
+C0709,M,Comercial,Assistente Comercial,Operacional,Recife,2025-04-05,,,2423.35,,,
+C0710,F,Financeiro,Assistente Financeiro,Operacional,Caruaru,2025-04-03,,,2560.33,,,
+C0711,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-04-02,2025-10-01,Dispensa sem justa causa,1749.77,Involuntária,6,6 a 12 meses
+C0712,M,Comercial,Analista Comercial,Analista,Recife,2025-04-02,2025-05-02,Acordo,4311.79,Involuntária,1,Até 3 meses
+C0713,M,Tecnologia,Desenvolvedor,Analista,Recife,2025-04-17,2025-05-25,Pedido de demissão,6572.78,Voluntária,1,Até 3 meses
+C0714,F,Financeiro,Assistente Financeiro,Operacional,Recife,2025-04-27,,,2610.42,,,
+C0715,F,Lojas,Operador de Loja,Operacional,Recife,2025-04-27,,,2082.33,,,
+C0716,F,Lojas,Operador de Loja,Operacional,Recife,2025-04-16,,,1645.58,,,
+C0717,M,Lojas,Operador de Loja,Operacional,Recife,2025-04-21,,,1710.13,,,
+C0718,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2025-04-06,,,2057.67,,,
+C0719,M,RH,Assistente de RH,Operacional,Caruaru,2025-05-11,,,2667.05,,,
+C0720,M,Lojas,Operador de Loja,Operacional,Recife,2025-05-16,,,1804.17,,,
+C0721,F,Lojas,Operador de Loja,Operacional,Recife,2025-05-26,,,1941.12,,,
+C0722,M,Tecnologia,Desenvolvedor,Analista,Recife,2025-05-13,,,6305.83,,,
+C0723,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-05-11,,,2078.1,,,
+C0724,F,Financeiro,Analista Financeiro,Analista,Recife,2025-05-26,,,5767.57,,,
+C0725,M,Comercial,Assistente Comercial,Operacional,Recife,2025-05-12,,,2753.44,,,
+C0726,M,RH,Coordenador de RH,Gestão,Caruaru,2025-05-17,2025-07-20,Pedido de demissão,8665.85,Voluntária,2,Até 3 meses
+C0727,F,Lojas,Operador de Loja,Operacional,Recife,2025-05-24,,,1748.18,,,
+C0728,F,Comercial,Gerente Comercial,Gestão,Petrolina,2025-05-04,,,12398.13,,,
+C0729,F,Tecnologia,Analista de Sistemas,Analista,Petrolina,2025-05-02,,,6479.41,,,
+C0730,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-05-04,,,2457.29,,,
+C0731,M,Lojas,Operador de Loja,Operacional,Recife,2025-05-01,,,1890.88,,,
+C0732,F,Tecnologia,Analista de Sistemas,Analista,Recife,2025-05-06,,,6994.62,,,
+C0733,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-05-12,2025-11-05,Dispensa sem justa causa,2001.04,Involuntária,6,6 a 12 meses
+C0734,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-05-02,,,1829.57,,,
+C0735,F,Logística,Analista de Logística,Analista,Caruaru,2025-05-13,,,4027.61,,,
+C0736,F,Lojas,Operador de Loja,Operacional,Recife,2025-06-07,2025-07-15,Dispensa sem justa causa,1998.78,Involuntária,1,Até 3 meses
+C0737,F,Comercial,Assistente Comercial,Operacional,Recife,2025-06-01,,,2304.56,,,
+C0738,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-06-20,,,2082.35,,,
+C0739,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-06-27,2025-12-25,Pedido de demissão,1704.05,Voluntária,6,6 a 12 meses
+C0740,M,Lojas,Operador de Loja,Operacional,Recife,2025-06-08,,,1824.95,,,
+C0741,M,Financeiro,Controller,Gestão,Petrolina,2025-06-24,,,13034.59,,,
+C0742,F,Tecnologia,Analista de Sistemas,Analista,Recife,2025-06-05,,,5784.85,,,
+C0743,F,Tecnologia,Coordenador de TI,Gestão,Caruaru,2025-06-24,,,11748.16,,,
+C0744,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2025-06-25,,,1940.75,,,
+C0745,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-06-26,,,1824.24,,,
+C0746,F,Comercial,Assistente Comercial,Operacional,Caruaru,2025-06-10,,,2293.17,,,
+C0747,M,Lojas,Operador de Loja,Operacional,Recife,2025-06-13,,,1898.84,,,
+C0748,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-06-12,,,1986.61,,,
+C0749,M,Comercial,Analista Comercial,Analista,Recife,2025-06-18,,,4589.46,,,
+C0750,M,Lojas,Operador de Loja,Operacional,Recife,2025-06-22,2025-09-26,Pedido de demissão,2500.47,Voluntária,3,3 a 6 meses
+C0751,M,Lojas,Operador de Loja,Operacional,Recife,2025-06-14,,,1739.12,,,
+C0752,F,Financeiro,Assistente Financeiro,Operacional,Caruaru,2025-07-06,,,2330.09,,,
+C0753,M,Comercial,Analista Comercial,Analista,Caruaru,2025-07-14,,,4825.08,,,
+C0754,F,Lojas,Líder de Loja,Liderança,Recife,2025-07-02,,,5092.45,,,
+C0755,M,Financeiro,Assistente Financeiro,Operacional,Recife,2025-07-22,,,2926.23,,,
+C0756,M,Tecnologia,Desenvolvedor,Analista,Recife,2025-07-26,,,7612.13,,,
+C0757,M,Tecnologia,Desenvolvedor,Analista,Recife,2025-07-12,,,5480.42,,,
+C0758,F,Lojas,Operador de Loja,Operacional,Recife,2025-07-07,,,1970.36,,,
+C0759,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-07-15,2025-11-17,Pedido de demissão,1926.82,Voluntária,4,3 a 6 meses
+C0760,F,Lojas,Operador de Loja,Operacional,Recife,2025-07-19,,,1742.76,,,
+C0761,F,Comercial,Assistente Comercial,Operacional,Caruaru,2025-07-10,,,2320.33,,,
+C0762,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-07-02,,,1910.0,,,
+C0763,F,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-07-20,,,2606.19,,,
+C0764,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-07-10,,,1705.36,,,
+C0765,M,Lojas,Operador de Loja,Operacional,Recife,2025-07-26,,,2146.36,,,
+C0766,M,Lojas,Líder de Loja,Liderança,Recife,2025-07-18,,,3630.71,,,
+C0767,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-07-11,,,2053.92,,,
+C0768,M,RH,Coordenador de RH,Gestão,Recife,2025-08-07,,,10199.5,,,
+C0769,M,Logística,Auxiliar de Logística,Operacional,Petrolina,2025-08-02,,,1819.3,,,
+C0770,F,Lojas,Operador de Loja,Operacional,Recife,2025-08-04,,,1746.48,,,
+C0771,M,Tecnologia,Desenvolvedor,Analista,Caruaru,2025-08-06,,,5800.51,,,
+C0772,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-08-15,2025-09-12,Pedido de demissão,1727.42,Voluntária,1,Até 3 meses
+C0773,F,Lojas,Líder de Loja,Liderança,Recife,2025-08-08,,,3766.22,,,
+C0774,M,Lojas,Operador de Loja,Operacional,Recife,2025-08-08,,,1816.32,,,
+C0775,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-08-01,,,1946.44,,,
+C0776,M,Lojas,Operador de Loja,Operacional,Recife,2025-08-17,,,2000.95,,,
+C0777,F,Logística,Coordenador de Logística,Gestão,Caruaru,2025-08-07,,,8039.64,,,
+C0778,M,Comercial,Analista Comercial,Analista,Recife,2025-08-04,,,4517.35,,,
+C0779,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-08-04,,,2081.08,,,
+C0780,M,Tecnologia,Analista de Sistemas,Analista,Recife,2025-08-20,,,6384.97,,,
+C0781,M,Lojas,Operador de Loja,Operacional,Recife,2025-08-06,,,1773.18,,,
+C0782,M,Comercial,Analista Comercial,Analista,Recife,2025-08-01,,,4883.56,,,
+C0783,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-08-25,,,2104.5,,,
+C0784,F,Logística,Auxiliar de Logística,Operacional,Recife,2025-08-18,,,1758.52,,,
+C0785,F,Tecnologia,Analista de Sistemas,Analista,Recife,2025-08-13,,,6497.79,,,
+C0786,M,Lojas,Gerente de Loja,Gestão,Recife,2025-08-25,2025-11-09,Pedido de demissão,7111.27,Voluntária,3,3 a 6 meses
+C0787,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-08-11,,,1961.39,,,
+C0788,F,Lojas,Gerente de Loja,Gestão,Recife,2025-08-22,,,6592.95,,,
+C0789,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-08-14,,,1762.93,,,
+C0790,M,Lojas,Operador de Loja,Operacional,Recife,2025-08-20,2025-11-16,Dispensa sem justa causa,1803.39,Involuntária,3,3 a 6 meses
+C0791,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-08-26,,,1638.1,,,
+C0792,F,RH,Assistente de RH,Operacional,Recife,2025-08-16,,,2933.86,,,
+C0793,F,Lojas,Operador de Loja,Operacional,Recife,2025-08-20,,,1701.43,,,
+C0794,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-08-23,,,2050.61,,,
+C0795,M,Lojas,Operador de Loja,Operacional,Recife,2025-09-08,,,1897.57,,,
+C0796,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-09-24,,,2576.93,,,
+C0797,F,Comercial,Assistente Comercial,Operacional,Recife,2025-09-12,,,2472.45,,,
+C0798,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-09-12,,,1869.06,,,
+C0799,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-09-26,,,1676.92,,,
+C0800,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-09-03,,,1786.43,,,
+C0801,M,RH,Assistente de RH,Operacional,Petrolina,2025-09-02,,,2789.43,,,
+C0802,M,Comercial,Assistente Comercial,Operacional,Recife,2025-09-05,,,2721.4,,,
+C0803,F,Lojas,Operador de Loja,Operacional,Recife,2025-09-22,,,1666.35,,,
+C0804,M,Lojas,Operador de Loja,Operacional,Recife,2025-09-20,,,1789.61,,,
+C0805,F,Lojas,Operador de Loja,Operacional,Recife,2025-09-17,,,1825.8,,,
+C0806,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-09-15,,,1856.39,,,
+C0807,F,Lojas,Gerente de Loja,Gestão,Recife,2025-09-08,,,8265.28,,,
+C0808,M,Lojas,Operador de Loja,Operacional,Recife,2025-09-24,,,1863.26,,,
+C0809,M,RH,Assistente de RH,Operacional,Recife,2025-09-24,,,2789.0,,,
+C0810,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-09-09,,,1969.0,,,
+C0811,M,Lojas,Líder de Loja,Liderança,Recife,2025-09-20,,,3967.38,,,
+C0812,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-10-10,,,2036.9,,,
+C0813,M,Tecnologia,Coordenador de TI,Gestão,Recife,2025-10-20,,,15022.85,,,
+C0814,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-22,,,1897.92,,,
+C0815,M,Financeiro,Assistente Financeiro,Operacional,Caruaru,2025-10-03,,,2612.86,,,
+C0816,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-27,,,1673.49,,,
+C0817,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-10-01,,,2029.07,,,
+C0818,F,RH,Assistente de RH,Operacional,Caruaru,2025-10-21,2025-12-05,Pedido de demissão,2345.18,Voluntária,2,Até 3 meses
+C0819,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-07,,,1892.51,,,
+C0820,M,RH,Assistente de RH,Operacional,Recife,2025-10-24,,,2512.79,,,
+C0821,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-19,,,1818.19,,,
+C0822,F,Lojas,Gerente de Loja,Gestão,Recife,2025-10-02,,,7098.65,,,
+C0823,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-11,2025-12-12,Dispensa sem justa causa,1644.67,Involuntária,2,Até 3 meses
+C0824,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-10-27,,,2534.0,,,
+C0825,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-10-14,,,1923.73,,,
+C0826,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-21,,,1614.35,,,
+C0827,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-05,,,1820.62,,,
+C0828,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-01,,,1740.41,,,
+C0829,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-07,,,1917.48,,,
+C0830,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-10-20,,,1775.27,,,
+C0831,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-26,,,1957.31,,,
+C0832,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-21,,,1837.32,,,
+C0833,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-10-13,,,1768.54,,,
+C0834,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-10-24,,,2339.06,,,
+C0835,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-10-19,,,1887.65,,,
+C0836,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-24,,,1671.43,,,
+C0837,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-10-21,,,1789.05,,,
+C0838,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-10-24,,,1715.5,,,
+C0839,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-23,2025-12-14,Dispensa sem justa causa,1713.24,Involuntária,2,Até 3 meses
+C0840,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-10-15,,,1939.71,,,
+C0841,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-10-13,,,2102.54,,,
+C0842,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-10-12,2025-11-03,Pedido de demissão,1780.92,Voluntária,1,Até 3 meses
+C0843,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-15,,,1888.65,,,
+C0844,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-14,,,2044.67,,,
+C0845,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-10-06,,,1998.72,,,
+C0846,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-20,,,1780.16,,,
+C0847,M,Lojas,Operador de Loja,Operacional,Recife,2025-10-23,2025-11-17,Pedido de demissão,1781.43,Voluntária,1,Até 3 meses
+C0848,F,Lojas,Operador de Loja,Operacional,Recife,2025-10-27,,,1941.84,,,
+C0849,M,Tecnologia,Analista de Sistemas,Analista,Recife,2025-11-25,,,6355.13,,,
+C0850,F,Logística,Auxiliar de Logística,Operacional,Petrolina,2025-11-16,,,1938.07,,,
+C0851,F,Logística,Auxiliar de Logística,Operacional,Recife,2025-11-13,,,1807.45,,,
+C0852,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-14,,,1741.14,,,
+C0853,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-11-07,,,2668.51,,,
+C0854,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-11-27,,,1824.31,,,
+C0855,F,Comercial,Gerente Comercial,Gestão,Petrolina,2025-11-13,,,10146.47,,,
+C0856,M,Logística,Analista de Logística,Analista,Caruaru,2025-11-24,2025-12-26,Dispensa sem justa causa,4568.92,Involuntária,1,Até 3 meses
+C0857,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-10,2025-12-25,Pedido de demissão,1642.39,Voluntária,1,Até 3 meses
+C0858,F,Tecnologia,Analista de Sistemas,Analista,Caruaru,2025-11-04,,,5191.16,,,
+C0859,M,Tecnologia,Analista de Sistemas,Analista,Recife,2025-11-01,2025-12-07,Pedido de demissão,6595.55,Voluntária,1,Até 3 meses
+C0860,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-11-13,,,2327.85,,,
+C0861,M,Tecnologia,Analista de Sistemas,Analista,Petrolina,2025-11-09,,,7149.99,,,
+C0862,F,Tecnologia,Coordenador de TI,Gestão,Recife,2025-11-01,,,10873.24,,,
+C0863,M,RH,Analista de RH,Analista,Petrolina,2025-11-05,,,5102.78,,,
+C0864,M,Lojas,Operador de Loja,Operacional,Recife,2025-11-15,,,1804.1,,,
+C0865,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-11-03,,,1822.85,,,
+C0866,M,RH,Analista de RH,Analista,Recife,2025-11-18,,,4446.83,,,
+C0867,F,Comercial,Assistente Comercial,Operacional,Recife,2025-11-12,,,2151.2,,,
+C0868,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-11-14,,,1994.49,,,
+C0869,M,Comercial,Gerente Comercial,Gestão,Recife,2025-11-24,,,13531.96,,,
+C0870,M,Logística,Analista de Logística,Analista,Recife,2025-11-22,,,4282.79,,,
+C0871,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-26,,,1744.6,,,
+C0872,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-11-01,,,1936.27,,,
+C0873,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-11-14,,,1857.87,,,
+C0874,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-11-10,,,1769.02,,,
+C0875,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-04,,,1803.39,,,
+C0876,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-10,,,2133.58,,,
+C0877,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-11-05,,,1899.95,,,
+C0878,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-11-19,,,2077.09,,,
+C0879,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-11-06,,,1712.78,,,
+C0880,M,Lojas,Operador de Loja,Operacional,Caruaru,2025-11-04,,,1758.48,,,
+C0881,M,Lojas,Operador de Loja,Operacional,Petrolina,2025-11-08,,,1982.18,,,
+C0882,M,Lojas,Operador de Loja,Operacional,Recife,2025-11-20,,,1750.13,,,
+C0883,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-01,,,1858.59,,,
+C0884,F,Lojas,Operador de Loja,Operacional,Petrolina,2025-11-24,,,2024.34,,,
+C0885,F,Lojas,Operador de Loja,Operacional,Recife,2025-11-13,,,2481.75,,,
+C0886,F,Financeiro,Controller,Gestão,Recife,2025-12-13,,,12626.26,,,
+C0887,M,Financeiro,Assistente Financeiro,Operacional,Petrolina,2025-12-09,,,2713.16,,,
+C0888,F,Lojas,Operador de Loja,Operacional,Recife,2025-12-12,,,1778.6,,,
+C0889,F,Lojas,Operador de Loja,Operacional,Recife,2025-12-06,,,1958.69,,,
+C0890,F,Comercial,Assistente Comercial,Operacional,Recife,2025-12-24,,,2102.36,,,
+C0891,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-01,,,1788.19,,,
+C0892,F,Comercial,Assistente Comercial,Operacional,Recife,2025-12-05,,,2316.35,,,
+C0893,F,Logística,Auxiliar de Logística,Operacional,Recife,2025-12-13,,,2069.94,,,
+C0894,F,Lojas,Líder de Loja,Liderança,Recife,2025-12-12,,,3533.32,,,
+C0895,F,Tecnologia,Analista de Sistemas,Analista,Caruaru,2025-12-10,,,5658.03,,,
+C0896,M,Logística,Auxiliar de Logística,Operacional,Recife,2025-12-26,,,2027.52,,,
+C0897,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-12-05,,,2061.49,,,
+C0898,M,Comercial,Assistente Comercial,Operacional,Caruaru,2025-12-06,,,3116.12,,,
+C0899,M,Logística,Auxiliar de Logística,Operacional,Caruaru,2025-12-26,,,1907.86,,,
+C0900,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-06,,,1735.46,,,
+C0901,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-09,,,1908.44,,,
+C0902,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-23,,,1889.97,,,
+C0903,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-07,,,1852.38,,,
+C0904,M,RH,Assistente de RH,Operacional,Recife,2025-12-09,,,3002.06,,,
+C0905,M,Tecnologia,Coordenador de TI,Gestão,Recife,2025-12-11,,,11823.49,,,
+C0906,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-08,,,1839.38,,,
+C0907,F,Logística,Auxiliar de Logística,Operacional,Recife,2025-12-07,,,2017.01,,,
+C0908,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-12-25,,,1831.27,,,
+C0909,F,Lojas,Líder de Loja,Liderança,Caruaru,2025-12-17,,,3517.5,,,
+C0910,F,Lojas,Operador de Loja,Operacional,Caruaru,2025-12-19,,,1928.61,,,
+C0911,M,Lojas,Operador de Loja,Operacional,Recife,2025-12-13,,,2125.22,,,
